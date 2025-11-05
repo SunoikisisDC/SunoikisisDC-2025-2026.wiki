@@ -4,6 +4,7 @@ Organised by Gabriel Bodard (University of London) and Chiara Palladino (Durham 
 
 All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 
+1. Thu, January 15, 2026
 1. Thu, January 22, 2026
 1. Thu, January 29, 2026
 1. Thu, February 5, 2026
