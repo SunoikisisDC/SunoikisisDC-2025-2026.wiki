@@ -8,6 +8,7 @@ All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 1. Thu, January 29, 2026
 1. Thu, February 5, 2026
 1. Thu, February 12, 2026
+   * _Reading week_
 1. Thu, February 26, 2026
 1. Thu, March 5, 2026
 1. Thu, March 12, 2026
