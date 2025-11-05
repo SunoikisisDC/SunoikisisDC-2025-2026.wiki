@@ -3,7 +3,7 @@
 Programmes:
 
 * [Spring 2026: Digital Approaches to Cultural Heritage](Spring-Cultural-Heritage) (convened by Gabriel Bodard, Chiara Palladino)
-* [Summer 2026: Digital Classics and Byzantine Studies](Summer-Byzantine-Studies] (convened by Monica Berti, Martina Filosa)
+* [Summer 2026: Digital Classics and Byzantine Studies](Summer-Byzantine-Studies) (convened by Monica Berti, Martina Filosa)
 
 ### Introductory readings
 
