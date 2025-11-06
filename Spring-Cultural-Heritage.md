@@ -15,7 +15,7 @@ All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 1. Thu, March 12, 2026
 1. Thu, March 19, 2026
 
-### Introductory readings
+## Introductory readings
 
 Individual session pages list bibliographies on each topic. For general, introductory readings on digital classics see the long list below (more recent works are likely to be more useful and relevant):
 
