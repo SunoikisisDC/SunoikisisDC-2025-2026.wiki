@@ -1,0 +1,31 @@
+# 3D Modelling and Visualisation
+
+## SunoikisisDC Digital Approaches to Cultural Heritage: Session 2
+
+**Date**: Thursday January 15, 2026. 16:00-17:30 GMT.
+
+**Convenors**: Katrine Haydock, Despoina Sampatakou (University of Glasgow)
+
+**Youtube link**: tba
+
+**Slides**: tba
+
+## Outline
+
+> tba
+
+## Required readings
+
+* tba
+
+## Further readings
+
+* tba
+
+## Resources
+
+* tba
+
+## Exercise
+
+> tba
