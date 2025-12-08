@@ -8,7 +8,7 @@ All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 1. Thu, January 22, 2026: [Collaborative Cultural Heritage Geodata](2-Collaborative-Geodata) (Anne Chen, Sebastian Heath, Emily Helm)
 1. Thu, January 29, 2026: [3D Modelling and Visualisation](3-3D-Modelling) (Katrine Haydock, Despoina Sampatakou)
 1. Thu, February 5, 2026: [3D and 2½D Imaging](4-3D-Imaging) (Megan Kasten, Mathilde Touillon-Ricci)
-1. Thu, February 12, 2026: [Epigraphic-Object-Encoding](5-EpiDoc) (Gabriel Bodard, Anna Clara Maniero Azzolini, …)
+1. Thu, February 12, 2026: [Epigraphic Object Encoding](5-EpiDoc) (Gabriel Bodard, Anna Clara Maniero Azzolini, …)
    * _Reading week_
 1. Thu, February 26, 2026: [Working with Indigenous Heritage](6-Indigenous-Heritage) (Paula Granados García, Nicole Iu)
 1. Thu, March 5, 2026: [Geographic Information Systems](7-GIS) (Cian Colgan, Chiara Palladino, Rebecca Seifried)
