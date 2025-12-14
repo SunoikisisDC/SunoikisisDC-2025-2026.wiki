@@ -29,6 +29,7 @@
 * [Digital Classicist seminars](https://www.digitalclassicist.org/wip/)
 * [Computer Applications in Archaeology SIGS](https://caa-international.org/special-interest-groups/)
 * [CAA 2026 conference sessions](https://2026.caaconference.org/conference-sessions/)
+* [Digital Classical Philology](https://www.degruyterbrill.com/document/doi/10.1515/9783110599572/html#contents) (table of contents)
 
 ## Exercise
 
