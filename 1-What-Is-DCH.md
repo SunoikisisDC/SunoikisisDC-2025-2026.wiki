@@ -17,7 +17,7 @@
 ## Required readings
 
 * Crane, Gregory. 2004. "Classics and the Computer: An End of the History." In _A Companion to Digital Humanities_, eds. Schreibman, Siemens, Unsworth, pp. 46-55. Oxford: Blackwell. Available: https://companions.digitalhumanities.org/DH/?chapter=content/9781405103213_chapter_4.html
-* Terras, Melissa. 2010. "The Digital Classicist: Disciplinary Focus and Interdisciplinary Vision." In _Digital Research in the Study of Classical Antiquity_, eds. Bodard, Mahony, pp. 171-189. Ashgate. Available: http://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf [Wayback Machine](https://web.archive.org/web/20240726095109/https://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf)
+* Terras, Melissa. 2010. "The Digital Classicist: Disciplinary Focus and Interdisciplinary Vision." In _Digital Research in the Study of Classical Antiquity_, eds. Bodard, Mahony, pp. 171-189. Ashgate. Available: http://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf ([Wayback Machine](https://web.archive.org/web/20240726095109/https://www.ucl.ac.uk/infostudies/melissa-terras/research/Chapter_10_Terras.pdf))
 
 ## Further readings
 
