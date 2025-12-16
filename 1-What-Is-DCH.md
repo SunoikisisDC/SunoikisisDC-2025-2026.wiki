@@ -25,6 +25,8 @@
 * Brunner, Theodore F. 1993. “Classics and the Computer: The History of a Relationship.” In _Accessing Antiquity_, ed. Jon Solomon, pp. 10-33. Tucson: U. Arizona Press.
 * Coffee, Neil & Neil W. Bernstein. 2016. “Digital Methods and Classical Studies.” _Digital Humanities Quarterly_ 10.2. Available: https://dhq.digitalhumanities.org/vol/10/2/000253/000253.html
 * Crane, Gregory, Brent Seales & Melissa Terras. 2009. “Cyberinfrastructure for Classical Philology.” _Changing the Center of Gravity: Transforming Classical Studies Through Cyberinfrastructure._ _Digital Humanities Quarterly_ 3.1. Available: https://dhq.digitalhumanities.org/vol/3/1/000023/000023.html
+* Palladino, Chiara and G. Bodard. 2023. “Introduction.” In: Palladino & Bodard (eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_. Pp. 1–7. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.a.
+* Romanello, Matteo & G. Bodard. 2016. “Introduction.” In: Bodard & Romanello (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_. Pp. 1–11. London: Ubiquity Press. DOI: http://dx.doi.org/10.5334/bat.a.
 
 ## Resources
 
