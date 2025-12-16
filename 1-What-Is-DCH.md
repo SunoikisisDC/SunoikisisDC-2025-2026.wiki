@@ -21,6 +21,7 @@
 
 ## Further readings
 
+* Bodard, G. and Mahony, S., 2008. “‘Though much is taken, much abides’: Recovering antiquity through innovative digital methodologies: Introduction to the special issue.” _Digital Medievalist_ 4. DOI: http://doi.org/10.16995/dm.17
 * tba
 
 ## Resources
