@@ -12,7 +12,7 @@
 
 ## Outline
 
-> tba
+This session continues the theme of 3D approaches to cultural heritage by introducing 3D imaging and scanning. After a theoretical introduction, we offer case studies on the use of photogrammetry, reflectance transformation imaging (RTI) and photometric stereo imaging in research, documentation and dissemination, with examples from archaeology, epigraphy and museums. Finally we introduce a practical photogrammetry exercise for students to try at home, using a camera or mobile device and free software.
 
 ## Required readings
 
