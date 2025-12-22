@@ -33,7 +33,13 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 
 ## Resources
 
-* tba
+* [Sample photogrammetry photographic archive - Daniel Pett](https://drive.google.com/drive/folders/1LgHMXdZYsyGWj-Q-Qm4LmuSnfrcSghNE?usp=sharing) includes British Museum, Fitzwilliam Museum, Cleveland Museum, Ashmolean Museum objects
+* [British Museum on Sketchfab](https://sketchfab.com/britishmuseum)
+* [Fitzwilliam Museum on Sketchfab](https://sketchfab.com/fitzwilliammuseum)
+* Historic England (ed.) (2018). “3D Laser Scanning for Heritage: Advice and Guidance on the Use of Laser Scanning in Archaeology and Architecture”. Swindon: Historic England. https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/
+* Historic England. 2017. _Photogrammetric Applications for Cultural Heritage_. Historic England. Available: [https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/](https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/)
+* Historic Environment Scotland. 2018. _Short Guide: Applied Digital Documentation in the Historic Environment._ Available: https://www.historicenvironment.scot/archives-and-research/publications/publication/?publicationId=9b35b799-4221-46fa-80d6-a8a8009d802d
+* [Photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) from University of London
 
 ## Exercise
 
