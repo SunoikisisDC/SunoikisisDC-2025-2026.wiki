@@ -39,6 +39,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * Newhard, J. 2015. 3D Imaging in Mediterranean Archaeology: What are we doing, anyway? In B. R. Olson & W. R. Caraher (eds) Visions of Substance: 3D Imaging in Mediterranean Archaeology, 9–16. Grand Forks, North Dakota: The Digital Press @ University of North Dakota Available: https://www.academia.edu/11891675/3D_Imaging_in_Mediterranean_Archaeology_What_are_we_doing_anyway.
 * Cameron, F., & Kenderdine, S. eds. 2007. Theorizing Digital Cultural Heritage: A Critical Discourse. The MIT Press. Available: https://doi.org/10.7551/mitpress/9780262033534.001.0001.
 * Dawson, I., Meirion Jones, A., Minkin, L., & Reilly, P. eds. 2021. Diffracting Digital Images: Archaeology, Art Practice and Cultural Heritage. London: Routledge. Available: https://doi.org/10.4324/9781003042129.
+* Semple, S. et al. 2025. Chapter 27: Stone Sculpture: Futures. In Early Medieval Sculpture in Stone, Boydell Press Available: https://openaccess.boydellandbrewercms.com/?id=-307213.
 
 
 
