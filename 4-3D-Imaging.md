@@ -30,6 +30,14 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * Davide Tanasi, Ilenia Gradante & Stephan Hassam. 2019. "Best Practices for 3D Digital Recording and Global Sharing of Catacombs from Late Roman Sicily." *Studies in Digital Heritage* 3.1: 60.82. Available: http://dx.doi.org/10.14434/sdh.v3i1.25290.
 * Anca Timofan et al. 2019. "PANTHEON 3D: An Initiative in the Three-Dimensional Digitization of Romanian Cultural Heritage." *Studia Universitatis Babes-Bolyai Digitalia* 63.2: 65-83. Available: https://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/article/view/52.
 * Vandenbeusch, M., O’Flynn, D., & Moreno, B. 2021. “Layer by Layer: The Manufacture of Graeco-Roman Funerary Masks.” _The Journal of Egyptian Archaeology_, 107(1–2), 281–298. Available: https://doi.org/10.1177/03075133211050657.
+* Beale, G., Robertson, L., & Smith, N. 2025. What Next for Archaeological Representation?: Towards a creative practice of digital archaeology. Epoiesen.
+* Cameron, F., & Kenderdine, S. eds. 2007. Theorizing Digital Cultural Heritage: A Critical Discourse. The MIT Press. Available at: https://doi.org/10.7551/mitpress/9780262033534.001.0001.
+* Earl, G., Martinez, K., & Malzbender, T. 2010. Archaeological Applications of Polynomial Texture Mapping: Analysis, Conservation, and Representation. Journal of Archaeological Science 37(8): p.2040–2050.
+* Horn, C., Pitman, D., & Potter, R. 2019. An evaluation of the visualisation and interpretive potential of applying GIS data processing techniques to 3D rock art data. Journal of Archaeological Science: Reports 27: p.101971.
+* Jones, S., Jeffrey, S., Maxwell, M., Hale, A., & Jones, C. 2017. 3D heritage visualisation and the negotiation of authenticity: the ACCORD project. International Journal of Heritage Studies 24(4): p.333–353.
+* Molloy, B., & Milić, M. 2018. Wonderful Things? A Consideration of 3D Modelling of Objects in Material Culture Research. Open Archaeology 4(1): p.97–113.
+* Newhard, J. 2015. 3D Imaging in Mediterranean Archaeology: What are we doing, anyway? In B. R. Olson & W. R. Caraher (eds) Visions of Substance: 3D Imaging in Mediterranean Archaeology, 9–16. Grand Forks, North Dakota: The Digital Press @ University of North Dakota Available at: https://www.academia.edu/11891675/3D_Imaging_in_Mediterranean_Archaeology_What_are_we_doing_anyway.
+
 
 ## Resources
 
@@ -38,6 +46,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * [Fitzwilliam Museum on Sketchfab](https://sketchfab.com/fitzwilliammuseum)
 * Historic England (ed.) (2018). “3D Laser Scanning for Heritage: Advice and Guidance on the Use of Laser Scanning in Archaeology and Architecture”. Swindon: Historic England. https://historicengland.org.uk/images-books/publications/3d-laser-scanning-heritage/
 * Historic England. 2017. _Photogrammetric Applications for Cultural Heritage_. Historic England. Available: [https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/](https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/heag066-photogrammetric-applications-cultural-heritage/)
+* Historic England. 2013. Multi-light Imaging for Heritage Applications. Available at: [https://historicengland.org.uk/images-books/publications/multi-light-imaging-heritage-applications/](https://historicengland.org.uk/images-books/publications/multi-light-imaging-heritage-applications/)
 * Historic Environment Scotland. 2018. _Short Guide: Applied Digital Documentation in the Historic Environment._ Available: https://www.historicenvironment.scot/archives-and-research/publications/publication/?publicationId=9b35b799-4221-46fa-80d6-a8a8009d802d
 * [Photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) from University of London
 
