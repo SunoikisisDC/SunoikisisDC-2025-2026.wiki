@@ -30,13 +30,16 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * Davide Tanasi, Ilenia Gradante & Stephan Hassam. 2019. "Best Practices for 3D Digital Recording and Global Sharing of Catacombs from Late Roman Sicily." *Studies in Digital Heritage* 3.1: 60.82. Available: http://dx.doi.org/10.14434/sdh.v3i1.25290.
 * Anca Timofan et al. 2019. "PANTHEON 3D: An Initiative in the Three-Dimensional Digitization of Romanian Cultural Heritage." *Studia Universitatis Babes-Bolyai Digitalia* 63.2: 65-83. Available: https://digihubb.centre.ubbcluj.ro/journal/index.php/digitalia/article/view/52.
 * Vandenbeusch, M., O’Flynn, D., & Moreno, B. 2021. “Layer by Layer: The Manufacture of Graeco-Roman Funerary Masks.” _The Journal of Egyptian Archaeology_, 107(1–2), 281–298. Available: https://doi.org/10.1177/03075133211050657.
-* Beale, G., Robertson, L., & Smith, N. 2025. What Next for Archaeological Representation?: Towards a creative practice of digital archaeology. Epoiesen.
+* Beale, G., Robertson, L., & Smith, N. 2025. What Next for Archaeological Representation?: Towards a creative practice of digital archaeology. Epoiesen. Available: https://epoiesen.carleton.ca/2025/03/17/what-next-for-archaeological-representation/
 * Cameron, F., & Kenderdine, S. eds. 2007. Theorizing Digital Cultural Heritage: A Critical Discourse. The MIT Press. Available at: https://doi.org/10.7551/mitpress/9780262033534.001.0001.
-* Earl, G., Martinez, K., & Malzbender, T. 2010. Archaeological Applications of Polynomial Texture Mapping: Analysis, Conservation, and Representation. Journal of Archaeological Science 37(8): p.2040–2050.
-* Horn, C., Pitman, D., & Potter, R. 2019. An evaluation of the visualisation and interpretive potential of applying GIS data processing techniques to 3D rock art data. Journal of Archaeological Science: Reports 27: p.101971.
-* Jones, S., Jeffrey, S., Maxwell, M., Hale, A., & Jones, C. 2017. 3D heritage visualisation and the negotiation of authenticity: the ACCORD project. International Journal of Heritage Studies 24(4): p.333–353.
-* Molloy, B., & Milić, M. 2018. Wonderful Things? A Consideration of 3D Modelling of Objects in Material Culture Research. Open Archaeology 4(1): p.97–113.
-* Newhard, J. 2015. 3D Imaging in Mediterranean Archaeology: What are we doing, anyway? In B. R. Olson & W. R. Caraher (eds) Visions of Substance: 3D Imaging in Mediterranean Archaeology, 9–16. Grand Forks, North Dakota: The Digital Press @ University of North Dakota Available at: https://www.academia.edu/11891675/3D_Imaging_in_Mediterranean_Archaeology_What_are_we_doing_anyway.
+* Earl, G., Martinez, K., & Malzbender, T. 2010. Archaeological Applications of Polynomial Texture Mapping: Analysis, Conservation, and Representation. Journal of Archaeological Science 37(8): p.2040–2050. Available at: https://www.sciencedirect.com/science/article/abs/pii/S0305440310001093
+* Horn, C., Pitman, D., & Potter, R. 2019. An evaluation of the visualisation and interpretive potential of applying GIS data processing techniques to 3D rock art data. Journal of Archaeological Science: Reports 27: p.101971. Available: https://www.sciencedirect.com/science/article/pii/S2352409X19302329.
+* Jones, S., Jeffrey, S., Maxwell, M., Hale, A., & Jones, C. 2017. 3D heritage visualisation and the negotiation of authenticity: the ACCORD project. International Journal of Heritage Studies 24(4): p.333–353. Available: https://www.tandfonline.com/doi/full/10.1080/13527258.2017.1378905
+* Molloy, B., & Milić, M. 2018. Wonderful Things? A Consideration of 3D Modelling of Objects in Material Culture Research. Open Archaeology 4(1): p.97–113. Available: https://www.degruyterbrill.com/document/doi/10.1515/opar-2018-0006/html
+* Newhard, J. 2015. 3D Imaging in Mediterranean Archaeology: What are we doing, anyway? In B. R. Olson & W. R. Caraher (eds) Visions of Substance: 3D Imaging in Mediterranean Archaeology, 9–16. Grand Forks, North Dakota: The Digital Press @ University of North Dakota Available: https://www.academia.edu/11891675/3D_Imaging_in_Mediterranean_Archaeology_What_are_we_doing_anyway.
+* Cameron, F., & Kenderdine, S. eds. 2007. Theorizing Digital Cultural Heritage: A Critical Discourse. The MIT Press. Available: https://doi.org/10.7551/mitpress/9780262033534.001.0001.
+* Dawson, I., Meirion Jones, A., Minkin, L., & Reilly, P. eds. 2021. Diffracting Digital Images: Archaeology, Art Practice and Cultural Heritage. London: Routledge. Available: https://doi.org/10.4324/9781003042129.
+
 
 
 ## Resources
