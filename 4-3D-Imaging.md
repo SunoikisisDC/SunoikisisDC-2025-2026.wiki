@@ -43,4 +43,16 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 
 ## Exercise
 
-> tba
+Following the advice in this session (supplemented by the video tutorials listed below if you need them), practice the technique of photogrammetry on a small object or local monument.
+1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) on your computer, and activate the free 30-day trial license.
+1. Take c. 40–80 photographs, using a camera, phone, tablet, etc, making sure to capture every possible angle of the object in overlapping images.
+1. After deleting any blurred or overexposed images, import them into Metashape and run the three steps (align photos, build mesh, apply texture), and both save your work as a project and export it as a 3D model.
+1. [If applicable.] Bring your work to share with your tutor and fellow students at the next class.
+
+### Additional tutorials
+* [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
+* [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min) ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
+* [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
+* [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min) (Alicia Walsh)
+* [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min) (Alicia Walsh)
+* [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
