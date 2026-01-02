@@ -4,7 +4,7 @@
 
 **Date**: Thursday January 29, 2026. 16:00-17:30 GMT.
 
-**Convenors**: Katrine Haydock, Despoina Sampatakou (University of Glasgow)
+**Convenors**: Katrine Haydock, Despoina Sampatakou (University of Glasgow), Gabriel Bodard (University of London)
 
 **Youtube link**: tba
 
