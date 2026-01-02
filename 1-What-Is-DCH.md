@@ -12,7 +12,7 @@
 
 ## Outline
 
-This session serves as a general welcome to the spring 2026 SunoikisisDC semester on digital approaches to cultural heritage, and an introduction to digital humanities and computational approaches to the study of classics, antiquity and cultural heritage. We discuss disciplinary boundaries and intersections, 
+This session serves as a general welcome to the spring 2026 SunoikisisDC semester on digital approaches to cultural heritage, and an introduction to digital humanities and computational approaches to the study of classics, antiquity and cultural heritage. We discuss disciplinary boundaries and intersections, touch on the history of digital methods and disciplines, and consider the contexts, biases and other choices that influence what is included (and what is not) in various introductions to the topic—including tables of contents of collected volumes, conference panels, and syllabuses such as those in the SunoikisisDC series itself.
 
 ## Required readings
 
