@@ -4,7 +4,7 @@
 
 **Date**: Thursday January 15, 2026. 16:00-17:30 GMT.
 
-**Convenors**: Gabriel Bodard (University of London), Darcy Krasne (Columbia University), Chiara Palladino (Durham University)
+**Convenors**: Monica Berti (Leipzig University), Gabriel Bodard (University of London), Darcy Krasne (Columbia University), Chiara Palladino (Durham University), Polina Yordanova (University of Helsinki)
 
 **Youtube link**: tba
 
