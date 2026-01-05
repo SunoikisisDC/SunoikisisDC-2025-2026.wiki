@@ -69,7 +69,7 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 1. As discussed in this session, focus on the "Manuscript Description" features of the edition. Encode as many of the features of object description, document history, and other metadata as you can find.
    * The EpiDoc [Structure Quick Reference](https://svn.code.sf.net/p/epidoc/code/trunk/guidelines/msword/structure-cheatsheet.pdf) (PDF) will be a useful guide to encoding
    * For more detail, see EpiDoc Guidelines section on [Descriptive and Historical data](https://epidoc.stoa.org/gl/dev/app-allsupp.html)
-   * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
+   * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), [IOSPE](https://iospe.kcl.ac.uk/) or [CGRN](http://cgrn.ulg.ac.be/).
 
 ### Optional: Viewing, transforming, searching EpiDoc
 
