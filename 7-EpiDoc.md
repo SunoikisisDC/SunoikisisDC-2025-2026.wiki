@@ -42,6 +42,8 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 * [FAIR Epigraphy](https://ontology.inscriptiones.org/)
 * [Biblissima EpiVoc](https://thesaurus.mom.fr/?idt=th61)
 * [EpiDoc Markup list](https://jiscmail.ac.uk/epidoc-markup)
+* [EpiDoc bibliography at Wikipedia](https://en.wikipedia.org/wiki/EpiDoc)
+* [EpiDoc projects from Digital Classicist Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
 
 ## Exercise
 
