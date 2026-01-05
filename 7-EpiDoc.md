@@ -58,4 +58,21 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 
 ### Find some inscriptions or papyri to work on
 
-* tba
+1. Starting with a copy of the EpiDoc Template for each new document, create EpiDoc files for 2 or 3 inscriptions, papyri, seals or other text-bearing objects of your choice.
+   * Possible sources of inscriptions:
+     * Latin inscriptions: [EDH](https://edh-www.adw.uni-heidelberg.de/home/), [EDR](http://www.edr-edr.it/). Suggestions: [HD000063](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000063), [HD000319](https://edh-www.adw.uni-heidelberg.de/edh/inschrift/HD000319), [EDR000014](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?id_nr=EDR000014), [EDR000015](http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&id_nr=EDR000015).
+     * Greek inscriptions: [PHI](https://inscriptions.packhum.org/), [AIUK collections on AIO](https://www.atticinscriptions.com/browse/bysource/). Suggestions: [PH2302](https://inscriptions.packhum.org/text/2302), [PH334064](https://inscriptions.packhum.org/text/334064), [AIUK 2 no. 5](https://www.atticinscriptions.com/inscription/AIUK2/5?text_type=greek), [AIUK 2 no. 8](https://www.atticinscriptions.com/inscription/AIUK2/8?text_type=greek).
+     * Papyri: [Papyri.info](http://papyri.info). Suggestions: [BGU 1.4](http://papyri.info/ddbdp/bgu;1;4), [P.Oxy 5364](http://papyri.info/ddbdp/p.oxy;83;5364).
+     * [ORACC](https://oracc.museum.upenn.edu//projectlist.html) -- if you want to mark up a Cuneiform text
+     * [DAMOS](https://damos.hf.uio.no/) -- if you want to mark up a Mycenaean text
+     * Inscriptions in English: [Download archive](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/raw/master/2020-Digital-Classics-slides/gravestones.zip). Suggestions: 4334688516_155ff19988_o.jpg, 11402116453_87a952462e_h.jpg.; or search for "[broken gravestones](https://commons.wikimedia.org/w/index.php?search=gravestone+broken&title=Special:MediaSearch&go=Go&type=image)" in Wikimedia Commons or your favourite image resource.
+1. As discussed in this session, focus on the "Manuscript Description" features of the edition. Encode as many of the features of object description, document history, and other metadata as you can find.
+   * The EpiDoc [Structure Quick Reference](https://svn.code.sf.net/p/epidoc/code/trunk/guidelines/msword/structure-cheatsheet.pdf) (PDF) will be a useful guide to encoding
+   * For more detail, see EpiDoc Guidelines section on [Descriptive and Historical data](https://epidoc.stoa.org/gl/dev/app-allsupp.html)
+   * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), or [IOSPE](https://iospe.kcl.ac.uk/), or [CGRN](http://cgrn.ulg.ac.be/).
+
+### Optional: Viewing, transforming, searching EpiDoc
+
+1. Pasting your XML into the [iSicily Viewer](https://isicily.github.io/epidoc-viewer/) will display the transcribed text only in standard Leiden format
+1. Install the EFES platform onto your laptop, following the [Installation](https://github.com/EpiDoc/EFES/wiki/Installation) instructions
+1. If you are using the Oxygen XML editor ([download](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)) ([30-day free trial](https://www.oxygenxml.com/xml_editor/register.html?p=editor)), there is an EpiDoc-specific [Oxygen Stylesheets Project](https://github.com/EpiDoc/Training-materials) (see “[Running EpiDoc Stylesheets](https://github.com/EpiDoc/Training-materials/raw/master/Quickrefs/Running_Epidoc_Stylesheets.pdf)” for instructions) for transforming your XML files into HTML pages.
