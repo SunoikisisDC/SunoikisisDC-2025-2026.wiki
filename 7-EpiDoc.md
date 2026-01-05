@@ -24,7 +24,13 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 
 ## Resources
 
-* tba
+* [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* [EpiDoc Tutorials](https://github.com/EpiDoc/Tutorials/wiki/)
+* [WikiProject Epigraphy](https://www.wikidata.org/wiki/Wikidata:WikiProject_Epigraphy)
+* [WP:Epigraphy – Learning Wikidata](https://github.com/WikiProject-Epigraphy/Learning-Wikidata/wiki)
+* [EAGLE Vocabularies](https://www.eagle-network.eu/resources/vocabularies/)
+* [FAIR Epigraphy](https://ontology.inscriptiones.org/)
+* [Biblissima EpiVoc](https://thesaurus.mom.fr/?idt=th61)
 
 ## Exercise
 
