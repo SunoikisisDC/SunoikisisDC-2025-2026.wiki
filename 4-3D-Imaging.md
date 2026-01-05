@@ -6,7 +6,7 @@
 
 **Convenors**: Megan Kasten (University of Glasgow), Mathilde Touillon-Ricci (British Museum)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/BI2cf52f6-Q
 
 **Slides**: tba
 
