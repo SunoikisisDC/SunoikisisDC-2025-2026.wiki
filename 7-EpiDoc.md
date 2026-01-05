@@ -6,7 +6,7 @@
 
 **Convenors**: Gabriel Bodard, Anna Clara Maniero Azzolini (University of London), Polina Yordanova (University of Helsinki)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/FGZqljvsoow
 
 **Slides**: tba
 
