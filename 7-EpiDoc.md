@@ -54,7 +54,7 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
    1. tei-publisher-vscode (Visual Studio Code extension to support TEI editing)
    1. Scholarly XML (XML validator RELAX NG and Schematron)
 1. For the EpiDoc exercises: download the [EpiDoc Template](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml) (right-click on the link and "save link as…")
-1. You may find the [Text Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/cheetsheet.pdf) sheet a useful overview of text transcription elements, and the [Structured Data Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/structure-cheetsheet.pdf) a summary of descriptive and historical features.
+1. You may find the [Text Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/cheatsheet.pdf) sheet a useful overview of text transcription elements, and the [Structured Data Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/structure-cheatsheet.pdf) a summary of descriptive and historical features.
 
 ### Find some inscriptions or papyri to work on
 
