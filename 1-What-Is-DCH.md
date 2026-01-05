@@ -6,7 +6,7 @@
 
 **Convenors**: Monica Berti (Leipzig University), Gabriel Bodard (University of London), Darcy Krasne (Columbia University), Chiara Palladino (Durham University), Polina Yordanova (University of Helsinki)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/rSZtD4XdVdo
 
 **Slides**: tba
 
