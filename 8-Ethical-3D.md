@@ -12,7 +12,7 @@
 
 ## Outline
 
-> tba
+This session is one of several this semester to discuss issues relating to the use of 3D methods and technologies with cultural heritage materials. This week we focus on considerations for integrity and responsible and ethical practice, including accessibility and sustainability, and the engagement of local communities in archaeological research and decision making. We look at concrete examples of projects and collections, and consider open access to 3D heritage, sustainability of at-risk heritage, and the need for training of 3D heritage professionals (including archaeologists and museum personnel) in the need for responsible 3D practice.
 
 ## Required readings
 
@@ -24,7 +24,10 @@
 
 ## Resources
 
-* tba
+* [Open Heritage Statement](https://openheritagestatement.org/)
+* [CARE Principles](https://www.gida-global.org/care)
+* [UK Heritage 3D Data at Risk](https://commons.wikimedia.org/wiki/Commons:UK_Heritage_3D_Data_at_Risk)
+* [Ethical Responsibilities and 3D Practices in Cultural Heritage](https://github.com/SAS-DHRH/EthicalResponsibilities3D/wiki)
 
 ## Exercise
 
