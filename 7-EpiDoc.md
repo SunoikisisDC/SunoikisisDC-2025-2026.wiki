@@ -20,7 +20,17 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 
 ## Further readings
 
-* tba
+* Lisa Anderson & Heidi Wendt. 2014. "Ancient Relationships, Modern Intellectual Horizons: The practical challenges and possibilities of encoding Greek and Latin inscriptions." In ed. M.T. Rutz & M.M. Kersel, _Archaeologies of Text: Archaeology, Technology, and Ethics._ Oxbow Books (Joukowsky Institute Publication 6). Pp. 164–175.
+* Francesco Bianchini. 2023. "Looking beyond the text: Opportunities and challenges in the digitisation of Sanskrit inscriptions." In Palladino C. & Bodard G (eds.), *Can’t Touch This*. London: Ubiquity Press. Pp. 77–93. DOI: https://doi.org/10.5334/bcv.e 
+* G. Bodard & P. Yordanova. 2020. “Publication, Testing and Visualization with EFES: A tool for all stages of the EpiDoc editing process.” _Studia Digitalia Universitatis Babeș-Bolyai_ 65.1 (2020), pp. 17–35. Available: https://doi.org/10.24193/subbdigitalia.2020.1.02
+* Antonio E. Felle & Norbert Zimmermann. 2014. “Epigraphy, Art History, Archaelogy: A Case of Interaction between Research Projects: The Epigraphic Database Bari (UniBa, Italy) and the Domitilla Projekt (ÖAW, Austria).” In Orlandi, Santucci et al. (edd.) _Information Technologies for Epigraphy and Cultural Heritage Proceedings of the First EAGLE International Conference_. Pp. 95–116. Available: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf
+* Martina Filosa, Usama Gad & Gabriel Bodard. 2023. "Description, translation and process: Making the implicit explicit in digital editions of ancient text-bearing objects." In: Palladino, C. and Bodard, G. (Eds.), *Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage.* Pp. 51–75. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.d.
+* M. Filosa, A. Sopracasa, S. Stoyanova. 2020. “The Digital Enhancement of a Discipline: Byzantine Sigillography and Digital Humanities.” _magazén: International Journal for Digital and Public Humanities_ 1-1, 101–128. Available: http://doi.org/10.30687/mag//2020/01/006.
+* Heřmánková, Petra, Vojtěch Kaše, and Adéla Sobotková. 2021. "Inscriptions as Data: Digital Epigraphy in Macro-Historical Perspective." *Journal of Digital History* no. jdh001 (October). Available: https://journalofdigitalhistory.org/en/article/WBqfZzfi7nHK
+* Kalkhitashvili, Tamar. 2022. "Digital Edition of the Inscriptions of Georgia." *KADMOS* 14: 7–32. DOI: https://doi.org/10.32859/kadmos/14/7-32
+* Liuzzo, Pietro Maria. “EAGLE and EUROPEANA: Architecture Problems for Aggregation and Harmonization.” *Proceedings of the Symposium on Cultural Heritage Markup. Balisage Series on Markup Technologies* vol. 16 (2015). DOI: https://doi.org/10.4242/BalisageVol16.Liuzzo01
+* Nicola Reggiani. 2017. “Cataloguing Metadata.” in _Digital Papyrology I: Methods, Tools and Trends_. De Gruyter. Pp. 37–117. Available: https://doi.org/10.1515/9783110547474-003
+* Irene Vagionakis. 2021. “Cretan Institutional Inscriptions: A New EpiDoc Database.” _Journal of the Text Encoding Initiative_. Available: https://doi.org/10.4000/jtei.3570
 
 ## Resources
 
@@ -31,6 +41,7 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 * [EAGLE Vocabularies](https://www.eagle-network.eu/resources/vocabularies/)
 * [FAIR Epigraphy](https://ontology.inscriptiones.org/)
 * [Biblissima EpiVoc](https://thesaurus.mom.fr/?idt=th61)
+* [EpiDoc Markup list](https://jiscmail.ac.uk/epidoc-markup)
 
 ## Exercise
 
