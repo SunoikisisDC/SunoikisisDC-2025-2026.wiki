@@ -45,4 +45,15 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 
 ## Exercise
 
-> tba
+### Technical requirements and downloads
+
+1. Install the free [Visual Studio Code](https://code.visualstudio.com/download) editor. If you need any help installing or activating this free software, please speak to your university's IT support as soon as possible. Useful plugins: please go to the **Extensions** button on the left bar (5th button down) and search for:
+   1. XML (XML Language Support by Red Hat)
+   1. tei-publisher-vscode (Visual Studio Code extension to support TEI editing)
+   1. Scholarly XML (XML validator RELAX NG and Schematron)
+1. For the EpiDoc exercises: download the [EpiDoc Template](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml) (right-click on the link and "save link as…")
+1. You may find the [Text Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/cheetsheet.pdf) sheet a useful overview of text transcription elements, and the [Structured Data Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/structure-cheetsheet.pdf) a summary of descriptive and historical features.
+
+### Find some inscriptions or papyri to work on
+
+* tba
