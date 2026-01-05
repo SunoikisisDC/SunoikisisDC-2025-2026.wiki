@@ -30,7 +30,7 @@ This session serves as a general welcome to the spring 2026 SunoikisisDC semeste
 
 ## Resources
 
-* [Digital Classicist categories](https://wiki.digitalclassicist.org/Special:Categories)
+* [Digital Classicist wiki categories](https://wiki.digitalclassicist.org/Special:Categories)
 * [SunoikisisDC syllabi](https://sunoikisisdc.github.io/#academic-years)
 * [Digital Classicist seminars](https://www.digitalclassicist.org/wip/)
 * [Computer Applications in Archaeology SIGS](https://caa-international.org/special-interest-groups/)
