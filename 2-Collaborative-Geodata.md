@@ -6,7 +6,7 @@
 
 **Convenors**: Anne Chen (Bard College), Sebastian Heath (New York University), Emily Helm (Yale University)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/WHxq0YJU-OM
 
 **Slides**: tba
 
