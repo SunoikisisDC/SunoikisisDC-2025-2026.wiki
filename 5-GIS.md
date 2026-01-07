@@ -6,7 +6,7 @@
 
 **Convenors**: Cian Colgan (Furman University), Chiara Palladino (Durham University), Rebecca Seifried (University of Massachusetts Amherst)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/3OFNkwNLEuM
 
 **Slides**: tba
 
