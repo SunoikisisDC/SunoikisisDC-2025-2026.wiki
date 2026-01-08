@@ -13,7 +13,7 @@
 ## Outline
 
 > tba
-<!-- This is the first of several sessions on 3D technologies and methods applied to cultural heritage and historical materials. This presentation focuses on 3D modelling, sometimes also called “visualisation” or “reconstruction,” which involves recreating in software a virtual 3D model, such as a heritage object that is damaged, incomplete or lost, or a conceptual or planned object that is not yet built, for demonstration, testing, or conservation. After a general introduction to 3D methods in general and computer aided design/modelling in particular, we present two concrete case studies: (…) and (…). We end by proposing as a practical exercise working through a tutorial to reconstruct one chamber of the ruined Temple of Isis in Pompeii. -->
+<!-- This is the first of several sessions on 3D technologies and methods applied to cultural heritage and historical materials. This presentation focuses on 3D modelling, sometimes also called “visualisation” or “reconstruction,” which involves recreating in software a virtual 3D model, such as a heritage object that is damaged, incomplete or lost, or a conceptual or planned object that is not yet built, for demonstration, testing, or conservation. After a general introduction to 3D methods in general and computer aided design/modelling in particular, we use case studies in archaeogaming and virtual museum spaces to consider some of the uses of 3D visualisations. We end by proposing as a practical exercise working through a tutorial to reconstruct one chamber of the ruined Temple of Isis in Pompeii. -->
 
 ## Required readings
 
