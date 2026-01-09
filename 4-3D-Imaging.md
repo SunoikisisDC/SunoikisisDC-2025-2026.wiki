@@ -2,7 +2,7 @@
 
 ## SunoikisisDC Digital Approaches to Cultural Heritage: Session 4
 
-**Date**: Thursday February 5, 2026. 16:00-17:30 GMT.
+**Date**: Thursday 5th February 2026. 16:00-17:30 GMT.
 
 **Convenors**: Megan Kasten (University of Glasgow), Mathilde Touillon-Ricci (British Museum)
 
