@@ -6,7 +6,7 @@
 
 **Convenors**: Paula Granados García (British Museum), Nicole Iu
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/SE_VwtP7r2E
 
 **Slides**: tba
 
