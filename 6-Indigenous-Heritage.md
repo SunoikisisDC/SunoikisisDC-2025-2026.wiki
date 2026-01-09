@@ -12,7 +12,7 @@
 
 ## Outline
 
-> tba
+This session discusses some of the responsibilities and sensibilities that come with working with cultural heritage from outside our own historical settings, especially the heritage of living Indigenous cultures or from regions whose local populations tend to be underrepresented in the scholarly study and publication of their archaeology and material culture. We introduce the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care) (Collective benefit; Authority to control; Responsibility; Ethics), with a reminder that the study of classical antiquity is not insulated from such ethical concerns. Specific issues will be highlighted through case studies including Indigenous archaeology in Canada and the [Endangered Material Knowledge Programme](https://emkp.org/) at the British Museum. An exercise involving surveying digital humanities approaches to indigenous knowledges in the light of the CARE Principles will be suggested.
 
 ## Required readings
 
