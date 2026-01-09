@@ -2,7 +2,7 @@
 
 ## SunoikisisDC Digital Approaches to Cultural Heritage: Session 2
 
-**Date**: Thursday January 22, 2026. 16:00-17:30 GMT.
+**Date**: Thursday 22nd January, 2026. 16:00-17:30 GMT.
 
 **Convenors**: Anne Chen (Bard College), Sebastian Heath (New York University), Emily Helm (Yale University)
 
