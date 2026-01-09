@@ -2,7 +2,7 @@
 
 ## SunoikisisDC Digital Approaches to Cultural Heritage: Session 1
 
-**Date**: Thursday January 15, 2026. 16:00-17:30 GMT.
+**Date**: Thursday 15th January 2026. 16:00-17:30 GMT.
 
 **Convenors**: Monica Berti (Leipzig University), Gabriel Bodard (University of London), Darcy Krasne (Columbia University), Chiara Palladino (Durham University), Polina Yordanova (University of Helsinki)
 
