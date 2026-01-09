@@ -2,7 +2,7 @@
 
 ## SunoikisisDC Digital Approaches to Cultural Heritage: Session 7
 
-**Date**: Thursday March 5, 2026. 16:00-17:30 GMT.
+**Date**: Thursday 5th March 2026. 16:00-17:30 GMT.
 
 **Convenors**: Gabriel Bodard, Anna Clara Maniero Azzolini (University of London), Polina Yordanova (University of Helsinki)
 
