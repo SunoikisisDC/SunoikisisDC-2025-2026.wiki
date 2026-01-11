@@ -6,7 +6,7 @@
 
 **Convenors**: Thomas Flynn (Digital Heritage Consulting), Alicia Walsh (Leiden University)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/NHHwjXxp_qQ
 
 **Slides**: tba
 
