@@ -2,7 +2,7 @@
 
 Organised by Martina Filosa (University of Cologne) and Monica Berti (Leipzig University).
 
-All meetings on Tuesday at 17:30–19:00 CET
+All meetings on Tuesdays at 17:30–19:00 CET
 
 ### Programme
 
