@@ -43,4 +43,11 @@ This session serves as a general welcome to the spring 2026 SunoikisisDC semeste
 
 ## Exercise
 
-Starting from one of the lists of projects, tools, conference papers, chapters or other topics and resources in the [Resources](#Resources) section above
+Starting from one of the lists of projects, tools, conference papers, chapters or other topics and resources in the [Resources](#Resources) section above, or another similar list or table of contents that you find yourself, think about the coverage of this list of topics.
+
+1. What does this tell us about the coverage of digital classics (or archaeology, cultural heritage, digital humanities)?
+1. How comprehensive or representative is the list you have chosen to look at?
+1. What are the limiting disciplinary or definitional terms that have driven the selection of this list? Within those constraints, how representative do you think the list feels?
+1. What other biases or accidents might have affected the selection of topics on your list?
+1. What tools, methods or areas of classics are you surprised to see missing from this list?
+1. More generally, and after discussion with other students: Are there any areas, subdisciplines or sibling disciplines to classics that seem completely omitted from the lists you have seen and discussed?
