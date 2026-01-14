@@ -30,13 +30,17 @@ This session serves as a general welcome to the spring 2026 SunoikisisDC semeste
 
 ## Resources
 
-* [Digital Classicist wiki categories](https://wiki.digitalclassicist.org/Special:Categories)
+* [Digital Classicist wiki categories](https://wiki.digitalclassicist.org/Special:Categories) (see for example [Projects](https://wiki.digitalclassicist.org/Category:Projects) and [Tools](https://wiki.digitalclassicist.org/Category:Tools))
 * [SunoikisisDC syllabi](https://sunoikisisdc.github.io/#academic-years)
 * [Digital Classicist seminars](https://www.digitalclassicist.org/wip/)
 * [Computer Applications in Archaeology SIGS](https://caa-international.org/special-interest-groups/)
 * [CAA 2026 conference sessions](https://2026.caaconference.org/conference-sessions/)
+* [European Association for Digital Humanities projects list](https://eadh.org/projects)
+* [UK-Ireland Digital Humanities Association community interest groups](https://digitalhumanities-uk-ie.org/community-interest-groups/)
+* [Alliance of Digital Humanities Associations special interest groups](https://adho.org/sigs/)
+* [Pelagios Network partners](https://pelagios.org/partners/)
 * [Digital Classical Philology](https://www.degruyterbrill.com/document/doi/10.1515/9783110599572/html#contents) (table of contents)
 
 ## Exercise
 
-> tba
+Starting from one of the lists of projects, tools, conference papers, chapters or other topics and resources in the [Resources](#Resources) section above
