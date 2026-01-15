@@ -20,12 +20,15 @@ This session is the first of a few on the subject of spatial and geographical te
 
 ## Further readings
 
+* Blaney, Jonathan, "Introduction to the Principles of Linked Open Data." In The Programming Historian (2017). Available: https://programminghistorian.org/lessons/intro-to-linked-data
 * Blumenkron, A., Goodall, A. & Panesar, L. 2022. "Decolonising Wikipedia: opportunities for digital knowledge activism." _Spark: UAL Creative Teaching and Learning Journal_ 5.1, 95-100. Available: https://sparkjournal.arts.ac.uk/index.php/spark/article/view/159
 * Regine Heberlein. 2019. "On the Flipside: Wikidata for Cultural Heritage Metadata through the Example of Numismatic Description." _IFLA WLIC 2019 - Athens, Greece - Libraries: dialogue for change in Session 206 - Art Libraries with Subject Analysis and Access._ Available: http://library.ifla.org/id/eprint/2492
+* Randa El Khatib. 2019. "Laying the Foundation for Community-Driven, Open Cultural Gazetteers." KULA: knowledge creation, dissemination, and preservation studies 3.1, pp. 21–. Available: https://kula.uvic.ca/articles/10.5334/kula.53/
 * Martin L. Poulter. 2017. "Probing Parliament(s) with Wikidata." _Wiki Playtime_ 2017-02-07. Available: https://medium.com/wiki-playtime/probing-parliament-s-with-wikidata-8cdb54e5221b
 * Martin Poulter & Waqas Ahmed. 2021. "Representation of Non-Western Cultural Knowledge on Wikipedia: The Case of the Visual Arts" (preprint). Available: https://www.preprints.org/manuscript/202104.0770/v1
 * Schmidt, S. C., F. Thiery, and M. Trognitz. 2022. “Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata.” _Digital_ 2(3): 333–64. https://doi.org/10.3390/digital2030019* Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
 * Thornton, K., K. Seals-Knutt, and A. Chen. 2023. “Dura-Europos Stories: Developing Interactive Storytelling Applications Using Knowledge Graphs for Cultural Heritage Exploration.” _Semantic Web_ 14(2). Available: https://www.semantic-web-journal.net/system/files/swj3552.pdf
+* Vitale, Valeria. “Searching Maps by Words: How Machine Learning Changes the Way We Explore Map Collections.” Journal of Cultural Analytics, vol. 8, no. 1, Apr. 2023. Available: https://culturalanalytics.org/article/74293-searching-maps-by-words-how-machine-learning-changes-the-way-we-explore-map-collections
 
 ## Resources
 
