@@ -40,6 +40,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * Cameron, F., & Kenderdine, S. eds. 2007. Theorizing Digital Cultural Heritage: A Critical Discourse. The MIT Press. Available: https://doi.org/10.7551/mitpress/9780262033534.001.0001.
 * Dawson, I., Meirion Jones, A., Minkin, L., & Reilly, P. eds. 2021. Diffracting Digital Images: Archaeology, Art Practice and Cultural Heritage. London: Routledge. Available: https://doi.org/10.4324/9781003042129.
 * Semple, S. et al. 2025. Chapter 27: Stone Sculpture: Futures. In Early Medieval Sculpture in Stone, Boydell Press Available: https://openaccess.boydellandbrewercms.com/?id=-307213.
+* Barrett, J. et al. 2025. Seeing the Unseen. The Selene Project for 3D Digitization of Cultural Heritage. *Archiving Conference*, 2025, pp 36-41, [https://doi.org/10.2352/issn.2168-3204.2025.22.1.7](https://doi.org/10.2352/issn.2168-3204.2025.22.1.7)].
 
 
 
