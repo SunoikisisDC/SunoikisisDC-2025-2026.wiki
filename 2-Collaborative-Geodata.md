@@ -29,6 +29,7 @@ This session is the first of a few on the subject of spatial and geographical te
 * Schmidt, S. C., F. Thiery, and M. Trognitz. 2022. “Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata.” _Digital_ 2(3): 333–64. https://doi.org/10.3390/digital2030019* Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
 * Thornton, K., K. Seals-Knutt, and A. Chen. 2023. “Dura-Europos Stories: Developing Interactive Storytelling Applications Using Knowledge Graphs for Cultural Heritage Exploration.” _Semantic Web_ 14(2). Available: https://www.semantic-web-journal.net/system/files/swj3552.pdf
 * Vitale, Valeria. “Searching Maps by Words: How Machine Learning Changes the Way We Explore Map Collections.” Journal of Cultural Analytics, vol. 8, no. 1, Apr. 2023. Available: https://culturalanalytics.org/article/74293-searching-maps-by-words-how-machine-learning-changes-the-way-we-explore-map-collections
+* Watson, B.M., Provo, Alexandra & Burlingame, Kathleen. 2023. "Ethics in Linked Data Checklist." In _Ethics in Linked Data_, ed. B.M. Watson, A. Provo & K. Burlingame, pp. 437–58. Series on Critical Information Organization in LIS 1. Litwin Books. DOI: https://doi.org/10.5281/zenodo.10258208
 
 ## Resources
 
