@@ -39,4 +39,5 @@ This session is the first of a few on the subject of spatial and geographical te
 
 ## Exercise
 
-> tba
+_draft_
+The exercise is to create entries for submission to Global Approaches to Early Representations of the Human Figure. You'll have seen how to do this in class. For the exercise, fork the github repository at https://github.com/gaerhf/gaerhf-SunoikisisDC , edit the file gaerhf.ttl by adding 5 entries and create a pull request. You can also edit any wikipedia pages you link to if you think they need improvement.
