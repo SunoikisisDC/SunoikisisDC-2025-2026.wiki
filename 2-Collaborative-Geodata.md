@@ -29,6 +29,8 @@ This session is the first of a few on the subject of spatial and geographical te
 * Schmidt, S. C., F. Thiery, and M. Trognitz. 2022. “Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata.” _Digital_ 2(3): 333–64. https://doi.org/10.3390/digital2030019* Alexander Stinson, Sandra Fauconnier & Liam Wyatt. 2018. “Stepping Beyond Libraries: The Changing Orientation in Global GLAM-Wiki.” JLIS.it 9.3, 16–34. Available: http://dx.doi.org/10.4403/jlis.it-12480
 * Thornton, K., K. Seals-Knutt, and A. Chen. 2023. “Dura-Europos Stories: Developing Interactive Storytelling Applications Using Knowledge Graphs for Cultural Heritage Exploration.” _Semantic Web_ 14(2). Available: https://www.semantic-web-journal.net/system/files/swj3552.pdf
 * Vitale, Valeria. “Searching Maps by Words: How Machine Learning Changes the Way We Explore Map Collections.” Journal of Cultural Analytics, vol. 8, no. 1, Apr. 2023. Available: https://culturalanalytics.org/article/74293-searching-maps-by-words-how-machine-learning-changes-the-way-we-explore-map-collections
+* Vitale, Valeria, Pau de Soto, Rainer Simon, Elton Barker, Leif Isaksen and Rebecca Kahn. 2021. "Pelagios – Connecting Histories of Place. Part I: Methods and Tools." _International Journal of Humanities and Arts Computing_ 15:1-2. DOI: https://doi.org/10.3366/ijhac.2021.0260
+* Kahn, R., Leif Isaksen, Elton Barker, Rainer Simon, Pau de Soto and Valeria Vitale. 2021. "Pelagios – Connecting Histories of Place. Part II: From Community to Association." _International Journal of Humanities and Arts Computing_ 15:1-2. DOI https://doi.org/10.3366/ijhac.2021.0263
 * Watson, B.M., Provo, Alexandra & Burlingame, Kathleen. 2023. "Ethics in Linked Data Checklist." In _Ethics in Linked Data_, ed. B.M. Watson, A. Provo & K. Burlingame, pp. 437–58. Series on Critical Information Organization in LIS 1. Litwin Books. DOI: https://doi.org/10.5281/zenodo.10258208
 
 ## Resources
@@ -40,5 +42,12 @@ This session is the first of a few on the subject of spatial and geographical te
 
 ## Exercise
 
+### Option 1
+
 _draft_
+
 The exercise is to create entries for submission to Global Approaches to Early Representations of the Human Figure. You'll have seen how to do this in class. For the exercise, fork the github repository at https://github.com/gaerhf/gaerhf-SunoikisisDC , edit the file gaerhf.ttl by adding 5 entries and create a pull request. You can also edit any wikipedia pages you link to if you think they need improvement.
+
+### Option 2
+
+* [Exercise: Explore Wikidata editing](https://docs.google.com/document/d/1mnVkfa8UFp7y-yp6afhDK2oDVP6FQKsjIynvKTgHROI/)
