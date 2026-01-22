@@ -50,12 +50,12 @@ This session is the first of a few on the subject of spatial and geographical te
    1. [Wikipedia](https://en.wikipedia.org/wiki/Category:Ancient_art) (Category "Ancient art"), [Wikidata](https://www.wikidata.org/wiki/Special:WhatLinksHere/Q2277510) (What links to "Ancient art") or [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Ancient_art)
    1. [British Museum collections](https://www.britishmuseum.org/collection/)
    1. …
-1. (Optional) you may find it useful to improve (or even create) the Wikipedia page for your object, in order for GAERHF to point to it.
+1. (_Optional_) You may find it useful to improve (or even create) the Wikipedia page for your object, in order for GAERHF to point to it.
 
 **Part 2**
 
-
-…
+1. Fork the Git repository for [GAERHF data](https://github.com/gaerhf/gaerhf) from Github into your own account. Clone your copy of the repository to your personal computer, and make sure you are able to edit it there.
+1. Look at the file [gaerhf.ttl](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl) in your local filesystem
 
 _draft_
 
