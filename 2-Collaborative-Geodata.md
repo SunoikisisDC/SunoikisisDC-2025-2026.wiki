@@ -46,9 +46,14 @@ This session is the first of a few on the subject of spatial and geographical te
 
 **Part 1**
 
-…
+1. Find an image of a classical or other ancient artefact that depicts a human figure, and which is not yet represented in the [GAERHF](https://gaerhf.org/) website. The object to be included should have an open access or open licensed image associated with it, and a public-facing web page describing the object. You also need to know the (approximate) date and original location of the object. Good sources of information pages might include:
+   1. [Wikipedia](https://en.wikipedia.org/wiki/Category:Ancient_art) (Category "Ancient art"), [Wikidata](https://www.wikidata.org/wiki/Special:WhatLinksHere/Q2277510) (What links to "Ancient art") or [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Ancient_art)
+   1. [British Museum collections](https://www.britishmuseum.org/collection/)
+   1. …
+1. (Optional) you may find it useful to improve (or even create) the Wikipedia page for your object, in order for GAERHF to point to it.
 
 **Part 2**
+
 
 …
 
