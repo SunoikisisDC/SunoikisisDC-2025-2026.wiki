@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/WHxq0YJU-OM
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/raw/main/slides/SunoikisisDC-Spring-02-Collaborative-Geodata.pdf) (PDF)
 
 ## Outline
 
