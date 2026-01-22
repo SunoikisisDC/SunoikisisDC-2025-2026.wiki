@@ -57,7 +57,7 @@ This session is the first of a few on the subject of spatial and geographical te
 
 1. Fork the Git repository for [GAERHF data](https://github.com/gaerhf/gaerhf) from Github into your own account. Clone your copy of the repository to your personal computer, and make sure you are able to edit it there.
 1. Look at the file [gaerhf.ttl](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl) in your local filesystem to get a sense of what the RDF for one object's metadata looks like. (Note the objects start about 300 lines into the file: see for example the [Venus of Hohle Fels](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl#L308-L320) as one entry.
-   1. `:hohle-fels-figurine a :human-figure ;` – the RDF "type" declaration. May also read "`:group-of-human-figures`"
+   1. `:hohle-fels-figurine a :human-figure ;` – the RDF "type" declaration. The first part is a unique identifier for the object, which you will have to come up with for your entry. The second part may also read "`:group-of-human-figures`", as appropriate
    1. `rdfs:label "Female Figurine from Hohle Fels" ;` – the title of your record; keep it short
    1. `:described-by <https://en.wikipedia.org/wiki/Venus_of_Hohle_Fels> , <https://www.urmu.de/digitale-sammlung/objekt/frauenstatuette-1977-0119-0030-9000> , <https://www.nature.com/articles/nature07995> ;` — one or more webpages at which you found information about the object
    1. `:earliest-date -40000 ;` — start of the date range you want to assign the object in the timeline. Use '-' for BCE dates
