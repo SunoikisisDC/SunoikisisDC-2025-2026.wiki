@@ -77,3 +77,4 @@ This session is the first of a few on the subject of spatial and geographical te
 ### Option 2
 
 * [Exercise: Explore Wikidata editing](https://docs.google.com/document/d/1mnVkfa8UFp7y-yp6afhDK2oDVP6FQKsjIynvKTgHROI/)
+In this "choose your own adventure" introduction to Wikidata, consider editing/enriching statements based on expert-contributed completed [Roman Provinces Project (RPP)](http://romanprovinces.org/) guides to key archaeological sites, edit (or plan for editing) something you know, or practice adding citations from a print resource. Tutorials and helpful tips listed in the appendices for those who want to dive deeper.
