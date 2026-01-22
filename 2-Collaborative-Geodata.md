@@ -56,21 +56,22 @@ This session is the first of a few on the subject of spatial and geographical te
 
 1. Fork the Git repository for [GAERHF data](https://github.com/gaerhf/gaerhf) from Github into your own account. Clone your copy of the repository to your personal computer, and make sure you are able to edit it there.
 1. Look at the file [gaerhf.ttl](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl) in your local filesystem to get a sense of what the RDF for one object's metadata looks like. (Note the objects start about 300 lines into the file: see for example the [Venus of Hohle Fels](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl#L308-L320) as one entry.
-   1. `:hohle-fels-figurine a :human-figure ;`
-   1. `rdfs:label "Female Figurine from Hohle Fels" ;`
-   1. `:described-by <https://en.wikipedia.org/wiki/Venus_of_Hohle_Fels> , <https://www.urmu.de/digitale-sammlung/objekt/frauenstatuette-1977-0119-0030-9000> , <https://www.nature.com/articles/nature07995> ;`
-   1. `:earliest-date -40000 ;`
-   1. `:latest-date -35000 ;`
-   1. `:in-modern-country-note "Germany" ;`
-   1. `:note "Translated from the Museum Blaubeuren site: “The statuette is 40,000 years old and was carved from a mammoth tusk. It broke apart over time in the ground. Six fragments were pieced together to form an almost complete figure. Instead of a head, there is a loop in the neck area. The female figure was once worn as an amulet or piece of jewelry.”" ;`
-   1. `:material-note "Mammoth ivory" ;`
-   1. `:art-historical-culture-or-tradition :aurignacian ;`
-   1. `:representative-latlong-point (48.379167 9.755556) ;`
-   1. `:wikimedia-commons-image-page <https://commons.wikimedia.org/wiki/File:VenusHohlefels2.jpg>`
+   1. `:hohle-fels-figurine a :human-figure ;` – the RDF "type" declaration. May also read "`:group-of-human-figures`"
+   1. `rdfs:label "Female Figurine from Hohle Fels" ;` – the title of your record; keep it short
+   1. `:described-by <https://en.wikipedia.org/wiki/Venus_of_Hohle_Fels> , <https://www.urmu.de/digitale-sammlung/objekt/frauenstatuette-1977-0119-0030-9000> , <https://www.nature.com/articles/nature07995> ;` — one or more webpages at which you found information about the object
+   1. `:earliest-date -40000 ;` — start of the date range you want to assign the object in the timeline. Use '-' for BCE dates
+   1. `:latest-date -35000 ;` – end of the date range you want to assign the object in the timeline. Use '-' for BCE dates
+   1. `:in-modern-country-note "Germany" ;` – modern country corresponding to the area the object is from or in
+   1. `:note "Translated from the Museum Blaubeuren site: “The statuette is 40,000 years old and was carved from a mammoth tusk. It broke apart over time in the ground. Six fragments were pieced together to form an almost complete figure. Instead of a head, there is a loop in the neck area. The female figure was once worn as an amulet or piece of jewelry.”" ;` — a paragraph of description of the object and/or figure; may be copied from the source website **if** it is open licensed to permit this!
+   1. `:material-note "Mammoth ivory" ;` – the material or materials the object is made from
+   1. `:art-historical-culture-or-tradition :aurignacian ;` – the culture who created the object (from a list at the top of the TTL file)
+   1. `:representative-latlong-point (48.379167 9.755556) ;` – coordinates of the point on the map where you want the object to be represented; this may be at the level of a modern city or similar, rather than 1m² accurate findspot.
+   1. `:wikimedia-commons-image-page <https://commons.wikimedia.org/wiki/File:VenusHohlefels2.jpg>` — link to the image information if it is at Wikimedia commons. If not, you may use "`:thumbnail-image`" to link to an image elsewhere on the web instead.
+1. Copy this structure, and populate with the relevant information for your image. Keep a note of any data that you could not find or create, and ask for help in the [Issuetracker](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/issues/2) if you need to.
+1. Commit your changes to your local Git repository frequently. When it is more or less complete, push changes to your fork on Github.
+1. If you are happy with the quality and completeness of your contribution, go ahead and issue a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) to send your modified TTL file to Professor Heath. If you are unsure, wait until you have resolved any problems before issuing the PR.
 
-_draft_
-
-The exercise is to create entries for submission to Global Approaches to Early Representations of the Human Figure. You'll have seen how to do this in class. For the exercise, fork the github repository at https://github.com/gaerhf/gaerhf-SunoikisisDC , edit the file gaerhf.ttl by adding 5 entries and create a pull request. You can also edit any wikipedia pages you link to if you think they need improvement.
+<!-- The exercise is to create entries for submission to Global Approaches to Early Representations of the Human Figure. You'll have seen how to do this in class. For the exercise, fork the github repository at https://github.com/gaerhf/gaerhf-SunoikisisDC , edit the file gaerhf.ttl by adding 5 entries and create a pull request. You can also edit any wikipedia pages you link to if you think they need improvement. -->
 
 ### Option 2
 
