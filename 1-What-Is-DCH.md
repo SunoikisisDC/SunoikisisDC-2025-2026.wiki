@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/rSZtD4XdVdo
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/raw/main/slides/SunoikisisDC-Spring-01-What-Is-DCH.pdf) (PDF)
 
 ## Outline
 
