@@ -46,7 +46,7 @@ This session is the first of a few on the subject of spatial and geographical te
 
 **Part 1**
 
-1. Find an image of a classical or other ancient artefact that depicts a human figure, and which is not yet represented in the [GAERHF](https://gaerhf.org/) website. The object to be included should have an open access or open licensed image associated with it, and a public-facing web page describing the object. You also need to know the (approximate) date and original location of the object. Good sources of information pages might include:
+1. Find (at least one) image of a classical or other ancient artefact that depicts a human figure, and which is not yet represented in the [GAERHF](https://gaerhf.org/) website. The object to be included should have an open access or open licensed image associated with it, and a public-facing web page describing the object. You also need to know the (approximate) date and original location of the object. Good sources of information pages might include:
    1. [Wikipedia](https://en.wikipedia.org/wiki/Category:Ancient_art) (Category "Ancient art"), [Wikidata](https://www.wikidata.org/wiki/Special:WhatLinksHere/Q2277510) (What links to "Ancient art") or [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Ancient_art)
    1. [British Museum collections](https://www.britishmuseum.org/collection/)
    1. …
@@ -55,7 +55,18 @@ This session is the first of a few on the subject of spatial and geographical te
 **Part 2**
 
 1. Fork the Git repository for [GAERHF data](https://github.com/gaerhf/gaerhf) from Github into your own account. Clone your copy of the repository to your personal computer, and make sure you are able to edit it there.
-1. Look at the file [gaerhf.ttl](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl) in your local filesystem
+1. Look at the file [gaerhf.ttl](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl) in your local filesystem to get a sense of what the RDF for one object's metadata looks like. (Note the objects start about 300 lines into the file: see for example the [Venus of Hohle Fels](https://github.com/gaerhf/gaerhf/blob/main/gaerhf.ttl#L308-L320) as one entry.
+   1. `:hohle-fels-figurine a :human-figure ;`
+   1. `rdfs:label "Female Figurine from Hohle Fels" ;`
+   1. `:described-by <https://en.wikipedia.org/wiki/Venus_of_Hohle_Fels> , <https://www.urmu.de/digitale-sammlung/objekt/frauenstatuette-1977-0119-0030-9000> , <https://www.nature.com/articles/nature07995> ;`
+   1. `:earliest-date -40000 ;`
+   1. `:latest-date -35000 ;`
+   1. `:in-modern-country-note "Germany" ;`
+   1. `:note "Translated from the Museum Blaubeuren site: “The statuette is 40,000 years old and was carved from a mammoth tusk. It broke apart over time in the ground. Six fragments were pieced together to form an almost complete figure. Instead of a head, there is a loop in the neck area. The female figure was once worn as an amulet or piece of jewelry.”" ;`
+   1. `:material-note "Mammoth ivory" ;`
+   1. `:art-historical-culture-or-tradition :aurignacian ;`
+   1. `:representative-latlong-point (48.379167 9.755556) ;`
+   1. `:wikimedia-commons-image-page <https://commons.wikimedia.org/wiki/File:VenusHohlefels2.jpg>`
 
 _draft_
 
