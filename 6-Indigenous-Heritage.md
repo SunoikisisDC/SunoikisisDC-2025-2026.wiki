@@ -21,11 +21,7 @@ This session discusses some of the responsibilities and sensibilities that come 
 ## Further readings
 
 * African Regional Intellectual Property Organization (ARIPO). 2010. _Swakopmund Protocol on the Protection of Traditional Knowledge and Expressions of Folklore_. Available: https://www.wipo.int/edocs/lexdocs/treaties/en/ap010/trt_ap010.pdf
-* Majd Al-Shihabi. 2020. “Using Open Source Tools to Decolonize Map Archives: The Case of Palestine Open Maps.” Presentation. Available: https://bl.iro.bl.uk/work/ns/87e6d3f8-9992-4508-b8aa-3bf618840f98
 * Jane Anderson. 2010. "Indigenous/Traditional Knowledge & Intellectual Property, Examples of Use and Misuse of Indigenous Knowledge.” Available: https://web.law.duke.edu/cspd/itkpaper3/
-* Jane Anderson & Kimberly Christen. 2019. “Toward slow archives.” _Archival Science_ 19.2, 87-116. Available: https://doi.org/10.1007/s10502-019-09307-x
-* Jane Anderson & Kimberly Christen. 2019. “Decolonizing Attribution: Traditions of Exclusion.” _Journal of Radical Librarianship_ 5. 113-52. Available: https://journal.radicallibrarianship.org/index.php/journal/article/view/38/45
-* Michaela Benson, Sara Salem and Linda Tuhiwai Smith. 2020. “Decolonising Methodologies, 20 years on: An interview with Professor Linda Tuhiwai Smith.” Podcast. _The Sociological Review_. Available: https://www.thesociologicalreview.com/decolonising-methodologies-20-years-on-an-interview-with-professor-linda-tuhiwai-smith/
 * Bodard G., Granados García P., Mathur D., Rahal T., Wallace A., et al. 2024. ”Ethical Responsibilities and 3D Methods in Cultural Heritage.” White paper. REQUEST FOR COMMENTS. Available: https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf
 * Kathy Bowrey. 2016. “Speaking of Us, About Us and for Us: Telling Stories About Aboriginal Peoples from the Archives.” _Law and History_ 3. Available: https://papers.ssrn.com/abstract=2972438
 * Mira Burri. 2009. “Digital Technologies and Traditional Cultural Expressions: A Positive Look at a Difficult Relationship.” _International Journal of Cultural Property_ 17.1, 1-31. Available: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1487488
