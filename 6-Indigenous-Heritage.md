@@ -4,7 +4,7 @@
 
 **Date**: Thursday 26th February 2026. 16:00-17:30 GMT.
 
-**Convenors**: Paula Granados García (British Museum), Nicole Iu
+**Convenors**: Paula Granados García (British Museum), Nicole Iu (University of Ottawa)
 
 **Youtube link**: https://youtu.be/SE_VwtP7r2E
 
@@ -24,7 +24,7 @@ This session discusses some of the responsibilities and sensibilities that come 
 
 ## Resources
 
-* tba
+* [CARE Principles](https://www.gida-global.org/care)
 
 ## Exercise
 
