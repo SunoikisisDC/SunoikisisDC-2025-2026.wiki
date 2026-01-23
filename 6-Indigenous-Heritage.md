@@ -25,6 +25,7 @@ This session discusses some of the responsibilities and sensibilities that come 
 ## Resources
 
 * [CARE Principles](https://www.gida-global.org/care)
+* [Local Contexts](https://localcontexts.org/)
 
 ## Exercise
 
