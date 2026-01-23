@@ -16,7 +16,7 @@ This is the first of several sessions on 3D technologies and methods applied to 
 
 ## Required readings
 
-* tba
+* Vitale, V. 2023. “Ceci n’est pas un temple. Visual secondary sources between representation and documentation.” In: Palladino, C. and Bodard, G. (Eds.), Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage. Pp. 9–28. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.b.
 
 ## Further readings
 
@@ -33,7 +33,6 @@ This is the first of several sessions on 3D technologies and methods applied to 
 * Vespa, M., Giladi, Y., Marroquin Arroyave, E., Caino L., Milgram, J., Lewis, O., “Aristotle's Respiratory System – 3D Model,” in Lewis, O. et al., ATLOMY. Greco-Roman Anatomy Atlas (v. 1.1, 6/2023). Available: https://www.atlomy.com/three-d-model/aristotle_respiratory%20system_04082023_1559.glb/47.
    * Consider together with: Vespa, M., “Aristotle's Respiratory System: Discussion,” in Lewis, O. et al., ATLOMY. Greco-Roman Anatomy Atlas https://www.atlomy.com/model-details/47 (2023) (which explains the model and the research informing it).
 * Valeria Vitale. 2016. “Transparent, Multivocal, Cross-disciplinary: The Use of Linked Open Data and a Community-developed RDF Ontology to Document and Enrich 3D Visualisation for Cultural Heritage.” In: Bodard/Romanello, Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement. Pp. 147–168. London: Ubiquity Press. Available: http://dx.doi.org/10.5334/bat.i
-* Vitale, V. 2023. “Ceci n’est pas un temple. Visual secondary sources between representation and documentation.” In: Palladino, C. and Bodard, G. (Eds.), Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage. Pp. 9–28. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.b.
 * Watterson, Alice (2015). "Beyond Digital Dwelling: Re-thinking Interpretive Visualisation in Archaeology." Open Archaeology 1.1. Available: https://doi.org/10.1515/opar-2015-0006
 
 ## Resources
