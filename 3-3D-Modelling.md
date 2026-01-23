@@ -37,10 +37,11 @@ This is the first of several sessions on 3D technologies and methods applied to 
 
 ## Resources
 
-* tba
+* [3D Imaging and modelling videos](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/All-3D-Tutorials#3d-modelling-with-sketchup) from the SAS 3D summer school
+* [Getting started with Sketchup](https://help.sketchup.com/en/sketchup/getting-started-sketchup) (forum of training resources)
+* [Blender Studio training](https://studio.blender.org/training/)
 
 ## Exercise
-
 
 We recommend using the free [Sketchup Web](https://www.sketchup.com/products/sketchup-for-web) for this exercise. You will need to create a free account and login to use the online modelling features.
 
