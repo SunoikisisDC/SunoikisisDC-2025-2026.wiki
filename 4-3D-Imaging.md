@@ -60,7 +60,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 Following the advice in this session (supplemented by the video tutorials listed below if you need them), practice the technique of photogrammetry on a small object or local monument.
 1. Install [Agisoft Metashape](https://www.agisoft.com/downloads/installer/) on your computer, and activate the free 30-day trial license.
 1. Take c. 40–80 photographs, using a camera, phone, tablet, etc, making sure to capture every possible angle of the object in overlapping images.
-1. After deleting any blurred or overexposed images, import them into Metashape and run the three steps (align photos, build mesh, apply texture), and both save your work as a project and export it as a 3D model.
+1. After deleting any blurred or overexposed images, import them into Metashape and run the three key steps in the Workflow menu (Align photos, Build model, Build texture), and both save your work as a project and export it as a 3D model.
 1. [If applicable.] Bring your work to share with your tutor and fellow students at the next class.
 
 ### Additional tutorials
