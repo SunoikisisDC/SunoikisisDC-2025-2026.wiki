@@ -22,7 +22,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 
 * Barrett, J., Cano, J., Bayod, C., Blaskovic, C., del Bosque Arias, S., and Carrasco-Huertas, A. 2025. Seeing the Unseen. The Selene Project for 3D Digitization of Cultural Heritage. *Archiving Conference*, 2025, pp 36-41, [https://doi.org/10.2352/issn.2168-3204.2025.22.1.7](https://doi.org/10.2352/issn.2168-3204.2025.22.1.7)].
 * Beale, G., Robertson, L., & Smith, N. 2025. What Next for Archaeological Representation?: Towards a creative practice of digital archaeology. Epoiesen. Available: https://epoiesen.carleton.ca/2025/03/17/what-next-for-archaeological-representation/
-* A. Bentkowska-Kafel & L. MacDonald. 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press.
+* Bentkowska-Kafel, A. and MacDonald, L. 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press. Available: https://library.oapen.org/handle/20.500.12657/42785
 * Bonacchi, C., Bevan, A., Pett, D., Keinan-Schoonbaert, A., Sparks, R., Wexler, J., Wilkin, N. 2014. "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://hdl.handle.net/1893/27671.
 * Cameron, F., & Kenderdine, S. eds. 2007. Theorizing Digital Cultural Heritage: A Critical Discourse. The MIT Press. Available at: https://doi.org/10.7551/mitpress/9780262033534.001.0001.
 * Dawson, I., Meirion Jones, A., Minkin, L., & Reilly, P. eds. 2021. Diffracting Digital Images: Archaeology, Art Practice and Cultural Heritage. London: Routledge. Available: https://doi.org/10.4324/9781003042129.
