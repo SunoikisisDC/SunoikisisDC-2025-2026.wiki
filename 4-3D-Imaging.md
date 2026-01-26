@@ -53,6 +53,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * Historic Environment Scotland. 2018. _Short Guide: Applied Digital Documentation in the Historic Environment._ Available: https://www.historicenvironment.scot/archives-and-research/publications/publication/?publicationId=9b35b799-4221-46fa-80d6-a8a8009d802d
 * [Photogrammetry tutorials](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/Ehrenberg-2021#preliminary-viewing) from University of London
 * [Ogham in 3D 2.0 Database](https://ogham.celt.dias.ie/)
+* [Relight Github - for RTI processing](https://github.com/cnr-isti-vclab/relight/releases) 
 
 ## Exercise
 
