@@ -45,6 +45,7 @@ This session discusses some of the responsibilities and sensibilities that come 
 * [Anticolonial Research Library](https://www.anticolonialresearchlibrary.org/)
 * [3D Data Management and Sharing and Indigenous Cultural Heritage in Museums: Guidelines for RiddoDuottarMuseat](https://rdm.no/wp-content/uploads/2022/06/Data-management-plan_RDM_Approved-24.03.2022.pdf)
 * [University of Melbourne Indigenous Knowledges Research Hub](https://unimelb.libguides.com/c.php?g=932536&p=6741079)
+* [Nwulite Obodo Open Data License](https://licensingafricandatasets.com/nwulite-obodo-license)
 
 ## Exercise
 
