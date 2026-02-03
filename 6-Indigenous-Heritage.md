@@ -4,7 +4,7 @@
 
 **Date**: Thursday 26th February 2026. 16:00-17:30 GMT.
 
-**Convenors**: Paula Granados García (British Museum), Nicole Iu (University of Ottawa)
+**Convenors**: Paula Granados García (British Museum), Nicole Iu (University of Ottawa), Paula Rauhala (RiddoDuottarMuseat)
 
 **Youtube link**: https://youtu.be/SE_VwtP7r2E
 
