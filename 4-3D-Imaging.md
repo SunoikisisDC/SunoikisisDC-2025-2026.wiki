@@ -16,12 +16,11 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 
 ## Required readings
 
-* tba
+* Almevik, G, and Westin, J. 2026. Writing's on the wall: visual archaeology techniques to elicit the historical graffiti in Saint Sophia Cathedral in Kyiv. *Digital Applications in Archaeology and Cultural Heritage*, Volume 40: e00493, ISSN 2212-0548, https://doi.org/10.1016/j.daach.2025.e00493.
+* Barrett, J., Cano, J., Bayod, C., Blaskovic, C., del Bosque Arias, S., and Carrasco-Huertas, A. 2025. Seeing the Unseen. The Selene Project for 3D Digitization of Cultural Heritage. *Archiving Conference*, 2025, pp 36-41, [https://doi.org/10.2352/issn.2168-3204.2025.22.1.7](https://doi.org/10.2352/issn.2168-3204.2025.22.1.7)].
 
 ## Further readings
 
-* Almevik, G, and Westin, J. 2026. Writing's on the wall: visual archaeology techniques to elicit the historical graffiti in Saint Sophia Cathedral in Kyiv. *Digital Applications in Archaeology and Cultural Heritage*, Volume 40: e00493, ISSN 2212-0548, https://doi.org/10.1016/j.daach.2025.e00493.
-* Barrett, J., Cano, J., Bayod, C., Blaskovic, C., del Bosque Arias, S., and Carrasco-Huertas, A. 2025. Seeing the Unseen. The Selene Project for 3D Digitization of Cultural Heritage. *Archiving Conference*, 2025, pp 36-41, [https://doi.org/10.2352/issn.2168-3204.2025.22.1.7](https://doi.org/10.2352/issn.2168-3204.2025.22.1.7)].
 * Beale, G., Robertson, L., & Smith, N. 2025. What Next for Archaeological Representation?: Towards a creative practice of digital archaeology. _Epoiesen_. Available: https://epoiesen.carleton.ca/2025/03/17/what-next-for-archaeological-representation/
 * Bentkowska-Kafel, A. and MacDonald, L. 2017. _Digital Techniques for Documenting and Preserving Cultural Heritage_. Arc Humanities Press. Available: https://library.oapen.org/handle/20.500.12657/42785
 * Bonacchi, C., Bevan, A., Pett, D., Keinan-Schoonbaert, A., Sparks, R., Wexler, J., Wilkin, N. 2014. "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://hdl.handle.net/1893/27671.
@@ -40,6 +39,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 * K. Sengoku-Haga, 2017. "Polykleitos and his followers at work: how the Doryphoros was used." In J. M. Daehner et al. _Artistry in Bronze: the Greeks and their Legacy_. LA: Getty Conservation Institute. Available: http://www.getty.edu/publications/artistryinbronze/the-artist/10-haga-et-al/
 * Shydlovskyi, P., Kuijt, I., Skorokhod, V., Zotsenko, I.,
  Ivakin, V., Donaruma, W., and Field, S. 2023. "The tools of war: conflict and the destruction of Ukrainian cultural heritage." _Antiquity_ 97(396):e36. DOI: https://doi.org/10.15184/aqy.2023.159
+* Sichani, A-M, and Donnay, M. (eds). 2025. *Reframing Failure in Digital Scholarship*. University of London Press: London. DOI: https://doi.org/10.63674/yrab7358
 * Tanasi, D., Gradante, I., and Hassam, S. 2019. "Best Practices for 3D Digital Recording and Global Sharing of Catacombs from Late Roman Sicily." *Studies in Digital Heritage* 3.1: 60.82. Available: http://dx.doi.org/10.14434/sdh.v3i1.25290.
 * Vandenbeusch, M., O’Flynn, D., & Moreno, B. 2021. “Layer by Layer: The Manufacture of Graeco-Roman Funerary Masks.” _The Journal of Egyptian Archaeology_, 107(1–2), 281–298. Available: https://doi.org/10.1177/03075133211050657.
 
