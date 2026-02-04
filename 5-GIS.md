@@ -48,4 +48,12 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 
 ## Exercise
 
-> tba
+### Software setup
+
+1. Download and install [QGIS](https://www.qgis.org/download/). If you have an option, choose the **Long-Term Release (LTR)** for better stability. 
+    > Mac users, if you get an error message during install, see Apple’s how-to: [Open a Mac app from an unknown developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac)
+1. Open QGIS and install the QuickMapServices plugin:
+    1. From the "Plugins" menu, select "Manage and Install Plugins...".
+    1. In the filter box, search for "QuickMapServices".
+    1. Select QuickMapServices and click "Install Plugin".
+    1. Close the plugin manager. The plugin should now be available in the menu: Web > QuickMapServices.
