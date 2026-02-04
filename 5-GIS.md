@@ -37,7 +37,14 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 
 ## Resources
 
-* tba
+* [A Gentle Introduction to GIS](https://docs.qgis.org/3.40/en/docs/gentle_gis_introduction/index.html)
+* [Esri ArcGIS Blog #Cartography](https://www.esri.com/arcgis-blog/?s=#&tag=cartography)
+* [QGIS Tutorials and Tips](https://www.qgistutorials.com/en/) by Ujaval Ghandi
+* [QGIS4Arch and QGIS 2-Minute Tutorials](https://www.youtube.com/channel/UCGJRmg_lJWdOlVYJvu2l9mQ) by AnthroYeti
+
+**Previous Sunoikisis Demos and Exercises**
+* [SunoikisisDC 2021 - Geographic Information Systems](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/CH6-GIS): visibility analysis
+* [SunoikisisDC 2024 - GIS](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/4.-GIS): spatial queries and georeferencing a historical map
 
 ## Exercise
 
