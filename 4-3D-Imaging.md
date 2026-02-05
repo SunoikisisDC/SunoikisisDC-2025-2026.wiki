@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/BI2cf52f6-Q
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/raw/main/slides/SunoikisisDC-Spring-04-3D-Imaging.pdf) (PDF)
 
 ## Outline
 
