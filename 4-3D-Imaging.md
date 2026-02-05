@@ -17,7 +17,7 @@ This session continues the theme of 3D approaches to cultural heritage by introd
 ## Required readings
 
 * Almevik, G, and Westin, J. 2026. Writing's on the wall: visual archaeology techniques to elicit the historical graffiti in Saint Sophia Cathedral in Kyiv. *Digital Applications in Archaeology and Cultural Heritage*, Volume 40: e00493, ISSN 2212-0548, https://doi.org/10.1016/j.daach.2025.e00493
-* Barrett, J., Cano, J., Bayod, C., Blaskovic, C., del Bosque Arias, S., and Carrasco-Huertas, A. 2025. Seeing the Unseen. The Selene Project for 3D Digitization of Cultural Heritage. *Archiving Conference*, 2025, pp 36-41, DOI: https://doi.org/10.2352/issn.2168-3204.2025.22.1.7
+* Barrett, J., Cano, J., Bayod, C., Blaskovic, C., del Bosque Arias, S., and Carrasco-Huertas, A. 2025. Seeing the Unseen. The Selene Project for 3D Digitization of Cultural Heritage. *Archiving Conference*, 2025, pp. 36-41, DOI: https://doi.org/10.2352/issn.2168-3204.2025.22.1.7
 
 ## Further readings
 
