@@ -31,6 +31,7 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
 * Liuzzo, Pietro Maria. “EAGLE and EUROPEANA: Architecture Problems for Aggregation and Harmonization.” *Proceedings of the Symposium on Cultural Heritage Markup. Balisage Series on Markup Technologies* vol. 16 (2015). DOI: https://doi.org/10.4242/BalisageVol16.Liuzzo01
 * Nicola Reggiani. 2017. “Cataloguing Metadata.” in _Digital Papyrology I: Methods, Tools and Trends_. De Gruyter. Pp. 37–117. Available: https://doi.org/10.1515/9783110547474-003
 * Irene Vagionakis. 2021. “Cretan Institutional Inscriptions: A New EpiDoc Database.” _Journal of the Text Encoding Initiative_. Available: https://doi.org/10.4000/jtei.3570
+* Isabel Velázquez Soriano & David Espinosa Espinosa (Eds.), 2021. _Epigraphy in the Digital Age: Opportunities and Challenges in the Recording, Analysis and Dissemination of Inscriptions._ Archaeopress.
 
 ## Resources
 
