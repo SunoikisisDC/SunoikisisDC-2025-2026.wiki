@@ -16,7 +16,8 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 
 ## Required readings
 
-* tba
+* Li, Y., X. Jia, Z. Liu, L. Zhao, P. Sheng, and M.J. Storozum. 2022. “The Potential Impact of Rising Sea Levels on China's Coastal Cultural Heritage: A GIS Risk Assessment." _Antiquity_ 96(386): 406-421. Available: https://doi.org/10.15184/aqy.2022.1 
+* Seifried, R.M., C.A.M. Gardner, and M. Tatum. 2023. "Mapping the Leigh Fermors' journey through the Deep Mani in 1951." _Annual of the British School at Athens_ 118:417-440. Available: https://doi.org/10.1017/S0068245423000023
 
 ## Further readings
 
@@ -24,13 +25,11 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 * Bonnier, A., M. Finné, and E. Weiberg. 2019. "Examining Land-Use through GIS-Based Kernel Density Estimation: A Re-Evaluation of Legacy Data from the Berbati-Limnes Survey." _Journal of Field Archaeology_ 44(2):70-83. Available: https://doi.org/10.1080/00934690.2019.1570481
 * Donaldson, C., I.N. Gregory, and J.E. Taylor. 2017. "Locating the beautiful, picturesque, sublime and majestic: spatially analysing the application of aesthetic terminology in descriptions of the English Lake District." _Journal of Historical Geography_ 56:43-60. Available: https://www.sciencedirect.com/science/article/pii/S0305748817300178
 * Field, S., C. Heitman, and H. Richards-Rissetto. 2019. “A Least Cost Analysis: Correlative Modeling of the Chaco Regional Road System.” _Journal of Computer Applications in Archaeology_ 2(1):136-150. Available: https://doi.org/10.5334/jcaa.36
-* Li, Y., X. Jia, Z. Liu, L. Zhao, P. Sheng, and M.J. Storozum. 2022. “The Potential Impact of Rising Sea Levels on China's Coastal Cultural Heritage: A GIS Risk Assessment." _Antiquity_ 96(386): 406-421. Available: https://doi.org/10.15184/aqy.2022.1 
 * Lysandrou, V., and A. Agapiou. 2020. “The Role of Archival Aerial Photography in Shaping Our Understanding of the Funerary Landscape of Hellenistic and Roman Cyprus." _Open Archaeology_ 6: 417–433. Available: https://doi.org/10.1515/opar-2020-0117 
 * Murrieta-Flores, P., C. Donaldson, and I. Gregory. 2017. “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature.” _Digital Humanities Quarterly_ 11. Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
 * Rayne, L., J. Bradbury, D. Mattingly, G. Philip, R. Bewley, and A. Wilson. 2017. "From Above and on the Ground: Geospatial Methods for Recording Endangered Archaeology in the Middle East and North Africa." _Geosciences_ 7(4):100. Available: https://doi.org/10.3390/geosciences7040100
 * Richards-Rissetto, H. 2017. "An iterative 3D GIS analysis of the role of visibility in ancient Maya landscapes: A case study from Copan, Honduras." _Digital Scholarship in the Humanities_ 32(S2):ii195–ii212. Available: https://doi.org/10.1093/llc/fqx014
 * Salaris, Davide. 2025. “‘Royal’ road, ‘royal’ needs: a GIS-based approach to Achaemenid court logistics between royal capitals of Susa and Persepolis.” _Antiquity_:1–8. Available: https://doi.org/10.15184/aqy.2025.10227 
-* Seifried, R.M., C.A.M. Gardner, and M. Tatum. 2023. "Mapping the Leigh Fermors' journey through the Deep Mani in 1951." _Annual of the British School at Athens_ 118:417-440. Available: https://doi.org/10.1017/S0068245423000023
 * Turchetto, J. and G. Salemi. 2017. “Hide and Seek. Roads, Lookouts and Directional Visibility Cones in Central Anatolia.” _Open Archaeology_ 3:69-82. Available: https://doi.org/10.1515/opar-2017-0004
 * Tzvetkova, J. 2022. "Ancient Thrace: GIS and Reality." in Delev, P., Stoyanov, T. et al (eds.), _Ancient Thrace: Myth and Reality. The Proceedings of The Thirteenth International Congress of Thracology. Kazanlak, September 3 – 7, 2017_. Volume 2. Sofia. Pp. 355–364. Available: https://unipress.bg/image/catalog/1pdf/Ancient%20Thrace_Chast%202.pdf
 * Weiss, C. 2010. "Determining Function of Pompeian Sidewalk Features through GIS Analysis." In: Frischer, B., J. Webb Crawford, and D. Koller (eds.) _Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009_. BAR International Series S2079. Archaeopress, Oxford, pp. 363-372. Available: http://proceedings.caaconference.org/files/2009/43_Weiss_CAA2009.pdf
