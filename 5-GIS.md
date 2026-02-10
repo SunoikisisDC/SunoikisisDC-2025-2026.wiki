@@ -15,6 +15,12 @@
 This session introduces Geographic Information Systems (GIS) and illustrates how it can be used to explore spatial patterns in cultural heritage datasets. We begin with an overview of the basic building blocks of GIS, including raster and vector data types, spatial vs. attribute data, and coordinate reference systems. We include concrete case studies involving the use of GIS with ancient spatial data, and we show how to use [QGIS](https://qgis.org/)—a free and open-source software—to work with geospatial data. We also offer a hands-on exercise for learners to take away and try for themselves, with further reference to external tutorials.
 
 ## Required readings
+## London students
+
+* Seifried, R.M., C.A.M. Gardner, and M. Tatum. 2023. "Mapping the Leigh Fermors' journey through the Deep Mani in 1951." _Annual of the British School at Athens_ 118:417-440. Available: https://doi.org/10.1017/S0068245423000023
+* Li, Y., X. Jia, Z. Liu, L. Zhao, P. Sheng, and M.J. Storozum. 2022. “The Potential Impact of Rising Sea Levels on China's Coastal Cultural Heritage: A GIS Risk Assessment." _Antiquity_ 96(386): 406-421. Available: https://doi.org/10.15184/aqy.2022.1 
+
+### Durham students
 
 * Barker, Elton, Chiara Palladino, and Shai Gordin. 2024. “Digital Approaches to Investigating Space and Place in Classical Studies.” _The Classical Review_ 74(1):1–19. Available: https://doi.org/10.1017/S0009840X23002858
 * Salaris, Davide. 2025. “‘Royal’ road, ‘royal’ needs: a GIS-based approach to Achaemenid court logistics between royal capitals of Susa and Persepolis.” _Antiquity_:1–8. Available: https://doi.org/10.15184/aqy.2025.10227 
@@ -25,7 +31,6 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 * Bonnier, A., M. Finné, and E. Weiberg. 2019. "Examining Land-Use through GIS-Based Kernel Density Estimation: A Re-Evaluation of Legacy Data from the Berbati-Limnes Survey." _Journal of Field Archaeology_ 44(2):70-83. Available: https://doi.org/10.1080/00934690.2019.1570481
 * Donaldson, C., I.N. Gregory, and J.E. Taylor. 2017. "Locating the beautiful, picturesque, sublime and majestic: spatially analysing the application of aesthetic terminology in descriptions of the English Lake District." _Journal of Historical Geography_ 56:43-60. Available: https://www.sciencedirect.com/science/article/pii/S0305748817300178
 * Field, S., C. Heitman, and H. Richards-Rissetto. 2019. “A Least Cost Analysis: Correlative Modeling of the Chaco Regional Road System.” _Journal of Computer Applications in Archaeology_ 2(1):136-150. Available: https://doi.org/10.5334/jcaa.36
-* Li, Y., X. Jia, Z. Liu, L. Zhao, P. Sheng, and M.J. Storozum. 2022. “The Potential Impact of Rising Sea Levels on China's Coastal Cultural Heritage: A GIS Risk Assessment." _Antiquity_ 96(386): 406-421. Available: https://doi.org/10.15184/aqy.2022.1 
 * Lysandrou, V., and A. Agapiou. 2020. “The Role of Archival Aerial Photography in Shaping Our Understanding of the Funerary Landscape of Hellenistic and Roman Cyprus." _Open Archaeology_ 6: 417–433. Available: https://doi.org/10.1515/opar-2020-0117 
 * Murrieta-Flores, P., C. Donaldson, and I. Gregory. 2017. “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature.” _Digital Humanities Quarterly_ 11. Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
 * Palladino, C. and C. Colgan. 2025. ‘From the Pillars of Heracles to Ecbatana: Digital Representation of Ancient Travel Narratives’. In _Evolving Perspectives on Digital Classics_, edited by Anna Foka and Clelia LaMonica. Routledge.  https://doi.org/10.4324/9781003584155-7.
