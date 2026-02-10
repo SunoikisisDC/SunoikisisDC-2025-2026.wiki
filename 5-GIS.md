@@ -15,7 +15,7 @@
 This session introduces Geographic Information Systems (GIS) and illustrates how it can be used to explore spatial patterns in cultural heritage datasets. We begin with an overview of the basic building blocks of GIS, including raster and vector data types, spatial vs. attribute data, and coordinate reference systems. We include concrete case studies involving the use of GIS with ancient spatial data, and we show how to use [QGIS](https://qgis.org/)—a free and open-source software—to work with geospatial data. We also offer a hands-on exercise for learners to take away and try for themselves, with further reference to external tutorials.
 
 ## Required readings
-## London students
+### London students
 
 * Seifried, R.M., C.A.M. Gardner, and M. Tatum. 2023. "Mapping the Leigh Fermors' journey through the Deep Mani in 1951." _Annual of the British School at Athens_ 118:417-440. Available: https://doi.org/10.1017/S0068245423000023
 * Li, Y., X. Jia, Z. Liu, L. Zhao, P. Sheng, and M.J. Storozum. 2022. “The Potential Impact of Rising Sea Levels on China's Coastal Cultural Heritage: A GIS Risk Assessment." _Antiquity_ 96(386): 406-421. Available: https://doi.org/10.15184/aqy.2022.1 
