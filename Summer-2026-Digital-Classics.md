@@ -6,7 +6,7 @@ All meetings on Tuesdays at 17:30–19:00 CET
 
 ### Programme (coming soon)
 
-1. Tue, April 21, 2026: Session 1
+1. Tue, April 21, 2026: [Session 1](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-1)
 2. Tue, April 28, 2026: Session 2
 3. Tue, May 5, 2026: Session 3
 4. Tue, May 12, 2026: Session 4
