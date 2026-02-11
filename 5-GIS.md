@@ -69,6 +69,12 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 > To access the Least-Cost Path plugin, click Processing > Toolbox, then in the Processing Toolbox panel, scroll down to "Cost distance analysis".
  
 
+### Prerequisites
+1. Download the prerequisite data for this exercise. This includes:
+     1. A digital elevation model (DEM) raster, pre-clipped to the study area
+     1. Point vector data 
+> It is important to download *all* of the files with the point data. While shapefiles (.shp) are what GIS programs "use" when representing the geometry of features, all of the other files contain relevant data that the software reads, and hence they all need to be in the same folder as the shapefile.
+
 
 ### Analysis
 1. Verify our coordinate reference system (CRS; aka map projection)
