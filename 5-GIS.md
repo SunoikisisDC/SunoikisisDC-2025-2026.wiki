@@ -68,3 +68,66 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 
 > To access the Least-Cost Path plugin, click Processing > Toolbox, then in the Processing Toolbox panel, scroll down to "Cost distance analysis".
  
+## Analysis
+1. Verify our coordinate reference system (CRS; aka map projection)
+* *Project > Properties > CRS*
+ > We are using the EPSG:32637 (WGS84 / UTM zone 37N) projection to ensure that our distance measurements are accurate.
+
+2. Find our study area
+* *Right-click > Open attribute table > Right click 'Cerasus' entry > Zoom to feature*
+
+3. Calculate slope
+* *Raster > Analysis > Slope*
+     * **Input**: Our clipped DEM
+     * **Check** express slope as percentage instead of degrees
+     * **Save** to permanent file
+
+4. Calculate least-cost path
+* Ensure that you have properly installed the required third-party plugin (refer to Software Setup)
+* *Processing > Toolbox > Cost distance analysis > Least Cost Path*
+     * **Cost raster layer**: Our slope
+     * **Cost raster band**: Band 1
+     * **Start-point layer**: Cerasus (visited, selected feature only)
+     > Select Cerasus in the attribute table
+     * **End-point(s) layer**: Metropolis (ambiguous, selected features only)
+     > Select Metropolis in the attribute table
+     * **Output**: **Save** as a file
+
+5. Calculate cost accumulation rasters
+> There are a few different ways to accomplish this in QGIS, but for this example we will be using the built-in GRASS workflow
+* Navigate to the r.cost tool in the processing toolbox (Search or through *Processing > Toolbox > GRASS > Raster (r.*) > r.cost*
+     * **Unit cost layer**: Slope raster
+     * **Coordinates of starting point**: Select coordinates of Cerasus
+     * **Coordinates of stopping point**: Select coordinates of Metropolis
+     * (Optional) Check Use the ‘Knight’s move’
+     > This boosts accuracy, but takes longer to compute.
+     * Save the **Cumulative cost**, **Cost allocation map**, and **Movement directions** rasters to their respective files
+     > ***Please Note***: *You will get an error message if your slope is in the wrong CRS!*
+     > Recall that our data is in EPSG:32637 for more accurate distance calculations. To reproject our slope:
+           i. *Raster > Projections > Warp (reproject)*
+           ii. **Input**: Slope raster
+           iii. **Target CRS**: Our custom projection
+           iv. **Save** to a permanent file
+     * <u>**Repeat**</u> step <u>7b<u/>, but swapping the starting and ending point coordinates (ie. start coords are Metropolis, end coords are Cerasus)
+
+6. Combine cost accumulation rasters
+* *Raster > Raster calculator > Enter the following expression*:
+
+
+("[Origin_AccumCost]@1" + "[Destination_AccumCost]@1")
+    
+
+ > Substitute what is in brackets for your file names and remove the brackets (e.g. Ceras-Metro_AccumCost and Metro-Ceras_AccumCost)
+* **Save** output to file
+
+7. Decide and calculate corridor threshold
+* The output thus far is simply the combination of our two accumulated cost rasters for our origin and destination points. In order to actually turn it into a least-cost corridor, we will need to establish a percentile threshold.
+> A good rule of thumb is 10%
+* To do this, we will multiply our minimum value (in our case that is **16137.36**) by our desired percentage threshold (Taking the 10% lowest-value pixels would be multiplying by **1.10**, making our threshold value 16137.36 * 1.10 = **17751.096**)
+* *Raster (ensure you are selecting the proper Corridor Sum raster) > Raster calculator > enter this expression*:
+
+if ( "[Combined_AccumCost]@1" <= [17751.096], "[Combined_AccumCost]@1", 0/0 ) 
+
+ > Substitute what is in brackets for your file name and threshold respectively (and remove the brackets)
+* This equation is written to just show the 10% lowest-value pixels, with everything else rendered as a NoValue, which in QGIS defaults to not rendered on the map
+
