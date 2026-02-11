@@ -1,10 +1,8 @@
-## Sunoikisis Digital Classics Summer 2026 Program
+## Digital Scholarly Editions in Classics, Byzantine, and Medieval Studies
 
 Organised by Martina Filosa (University of Cologne) and Monica Berti (Leipzig University).
 
-All meetings on Tuesdays at 17:30–19:00 CET
-
-### Programme (coming soon)
+All meetings on Tuesdays at 16:30–18:00 BST = 17:30–19:00 CEST
 
 1. Tue, April 21, 2026: [Introduction to Digital Scholarly Editions](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-1) (Franz Fischer)
 2. Tue, April 28, 2026: [Tools and Environments for publishing Digital Scholarly Editions](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-2) (Chiara Martignano, Roberto Rosselli Del Turco)
