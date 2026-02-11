@@ -5,7 +5,7 @@ Organised by Martina Filosa (University of Cologne) and Monica Berti (Leipzig Un
 All meetings on Tuesdays at 16:30–18:00 BST = 17:30–19:00 CEST
 
 1. Tue, April 21, 2026: [Introduction to Digital Scholarly Editions](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-1) (Franz Fischer)
-2. Tue, April 28, 2026: [Tools and Environments for publishing Digital Scholarly Editions](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-2) (Chiara Martignano, Roberto Rosselli Del Turco)
+2. Tue, April 28, 2026: [Tools and Environments for Publishing Digital Scholarly Editions](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-2) (Chiara Martignano, Roberto Rosselli Del Turco)
 3. Tue, May 5, 2026: [From the Manuscript to the Digital Scholarly Edition](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-3) (Hannah Busch)
 4. Tue, May 12, 2026: [Linked Open Data in Digital Scholarly Editions](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-4) (Daniele Fusi, Paolo Monella)
 5. Tue, May 19, 2026: [Wikidata Queries for Greek and Latin Philology](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/Summer-2026-Session-5) (Monica Berti, Camillo Pellizzari)
