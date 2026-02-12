@@ -145,7 +145,7 @@ This session introduces Geographic Information Systems (GIS) and illustrates how
 if ( "[Combined_AccumCost]@1" <= [17751.096], "[Combined_AccumCost]@1", 0/0 ) 
 ```
 
-> Substitute what is in brackets for your file name and threshold respectively (and remove the brackets)
+> Substitute what is in brackets with your file name and threshold respectively (and remove the brackets)
 
 > This equation is written to just show the 10% lowest-value pixels, with everything else rendered as a NoValue, which in QGIS defaults to not rendered on the map.
 
