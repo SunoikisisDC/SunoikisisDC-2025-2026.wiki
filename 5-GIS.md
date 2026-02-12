@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/3OFNkwNLEuM
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/raw/main/slides/SunoikisisDC-spring-05-GIS.pdf) (PDF)
 
 ## Outline
 
