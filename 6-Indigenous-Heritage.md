@@ -22,6 +22,7 @@ This session discusses some of the responsibilities and sensibilities that come 
 
 * African Regional Intellectual Property Organization (ARIPO). 2010. _Swakopmund Protocol on the Protection of Traditional Knowledge and Expressions of Folklore_. Available: https://www.wipo.int/edocs/lexdocs/treaties/en/ap010/trt_ap010.pdf
 * Jane Anderson. 2010. "Indigenous/Traditional Knowledge & Intellectual Property, Examples of Use and Misuse of Indigenous Knowledge.” Available: https://web.law.duke.edu/cspd/itkpaper3/
+* Peter Bellegarde (ed.) 2018. _Indigenous Peoples Atlas of Canada_. Canadian Geographic. https://indigenouspeoplesatlasofcanada.ca/
 * Bodard G., Granados García P., Mathur D., Rahal T., Wallace A., et al. 2024. ”Ethical Responsibilities and 3D Methods in Cultural Heritage.” White paper. REQUEST FOR COMMENTS. Available: https://github.com/SAS-DHRH/EthicalResponsibilities3D/raw/main/drafts/Ethical-Responsibilities-3D-Approaches-to-Cultural-Heritage-0.5-RFC.pdf
 * Kathy Bowrey. 2016. “Speaking of Us, About Us and for Us: Telling Stories About Aboriginal Peoples from the Archives.” _Law and History_ 3. Available: https://papers.ssrn.com/abstract=2972438
 * Mira Burri. 2009. “Digital Technologies and Traditional Cultural Expressions: A Positive Look at a Difficult Relationship.” _International Journal of Cultural Property_ 17.1, 1-31. Available: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1487488
@@ -37,11 +38,14 @@ This session discusses some of the responsibilities and sensibilities that come 
 * Magnani, Matthew, Porsanger, Jelena et al. 2023. "Small collections remembered: Sámi material culture and community-based digitization at the Smithsonian Institution." _Museum Anthropology_ 46(2): 92–105. Available: https://www.researchgate.net/publication/374532951_Small_collections_remembered_Sami_material_culture_and_community-based_digitization_at_the_Smithsonian_Institution
 * Magnani, Matthew & Porsanger, Jelena. 2025. "The Three-Dimensional Revolution in Sápmi: Decolonising Emergent Technological Domains for Sustainable Museum Futures." In ed. Linkola-Aikio, I.-A., Keskitalo, P. et al. _Digital Indigenous Cultural Heritage._ Palgrave Macmillan. Pp. 23–42.
 * Chijioke Okorie. 2023. “Digital treatment of African cultural heritage: Shifting landmarks and implications for copyright exceptions for archives in Nigeria.” In Palladino, C. & Bodard, G. (Eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_. Pp. 225–244. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.l.
+* Parks Canada (2022) Georgian Bay Islands National Park of Canada and Beausoleil Island National Historic Site of Canada Management Plan. https://parks.canada.ca/pn-np/on/georg/info/gestion-management/plan-2022
+* Parks Canada (2024) “Overview of the Indigenous Stewardship Policy” https://parks.canada.ca/agence-agency/aa-ia/politique-policy/apercu-overview
 * Mathilde Pavis & Andrea Wallace. 2022. “Recommendations on Digital Restitution and Intellectual Property Restitution.” Zenodo. https://doi.org/10.5281/zenodo.7305104.
 * Tonia Sutherland & Alyssa Purcell. 2021. “A Weapon and a Tool:Decolonizing Description andEmbracing Redescriptionas Liberatory Archival Praxis.” _The International Journal ofInformation, Diversity, & Inclusion_ 5(1). Available: https://doi.org/10.33137/ijidi.v5i1.34669
 * Brigitte Vézina. 2020. “Ensuring Respect for Indigenous Cultures: A Moral Rights Approach.” _CIGI Papers_ No. 243 (May 2020). Available: https://www.cigionline.org/sites/default/files/documents/vezina-paper_1.pdf
 * Brigitte Vézina & Alexis Muscat. 2020. “Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies.” _Creative Commons blog_, 8 August 2020. Available: https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/
 * Alaka Wali. 2018. “Making Room for Native American Voices.” _Field Museum Blog_. Available: https://www.fieldmuseum.org/blog/making-room-native-american-voices
+* Warrior, Robert (ed.). 2014. _The World of Indigenous North America._ New York: Routledge. (Particularly the sections on “Geographies”, “Survival and Persistence”, “Institutions” and “A Complex, Modern World”.)
 
 ## Resources
 
