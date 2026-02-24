@@ -13,7 +13,7 @@ All meetings on Thursdays at 16:00–17:30 GMT = 17:00–18:30 CET
 1. Thu, February 26, 2026: [Working with Indigenous Heritage](6-Indigenous-Heritage) (Paula Granados García, Nicole Iu, Paula Rauhala)
 1. Thu, March 5, 2026: [Epigraphic Object Encoding](7-EpiDoc) (Gabriel Bodard, Anna Clara Maniero Azzolini, Polina Yordanova)
 1. Thu, March 12, 2026: [Ethics, Sustainability & Paradata in 3D Heritage](8-Ethical-3D) (Thomas Flynn, Alicia Walsh)
-1. Thu, March 19, 2026: tba
+1. Thu, March 19, 2026: [VR and Virtual Environments](9-VR) (tba)
 
 ## Introductory readings
 
