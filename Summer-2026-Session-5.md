@@ -12,7 +12,14 @@
 
 ## Outline
 
+- Intro to Wikidata and Query Service (10 minutes)
+- Pauly-Wissowa (query examples) 25 minutes
+- LAGL (query examples) 25 minutes
+
+
 ## Required readings
+
+
 
 ## Further readings
 
