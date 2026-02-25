@@ -20,7 +20,7 @@
 ## Required readings
 
 - [https://doi.org/10.5334/johd.457](https://doi.org/10.5334/johd.457)
-- [https://doi.org/10.5334/johd.423[(https://doi.org/10.5334/johd.423)
+- [https://doi.org/10.5334/johd.423](https://doi.org/10.5334/johd.423)
 
 ## Further readings
 
