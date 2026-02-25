@@ -16,7 +16,8 @@ This session discusses some of the responsibilities and sensibilities that come 
 
 ## Required readings
 
-* tba
+1. Mathilde Pavis & Andrea Wallace. 2022. “Recommendations on Digital Restitution and Intellectual Property Restitution.” Available at: https://doi.org/10.5281/zenodo.7305104.
+1. Granados García, P.L. and Ashley, C. 2023 ‘Preserving the intangible: The challenges and responsibilities of documenting material knowledge practices and skills through digital media’, in C. Palladino and G. Bodard (eds) _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_. London: Ubiquity Press. Available at: https://doi.org/10.5334/bcv.j.
 
 ## Further readings
 
@@ -30,7 +31,6 @@ This session discusses some of the responsibilities and sensibilities that come 
 * Kimberly A. Christen. 2012. “Does Information Really Want to be Free? Indigenous Knowledge Systems and the Question of Openness.” _International Journal of Communication_ 6, 2870–2893. Available: https://ijoc.org/index.php/ijoc/article/view/1618
 * Kimberly Christen, Alex Merril & Michael Wynne. 2017. “A Community of Relations: Mukurtu Hubs and Spokes.” _D-Lib Magazine_ 23.5/6, Available: https://doi.org/10.1045/may2017-christen
 * Csoba DeHass, Medeia & Hollinger, Eric. 2018. "3D Heritage Preservation and Indigenous Communities in the Circumpolar North." _Arctic Yearbook_. Available: https://www.researchgate.net/publication/332032910_3D_Heritage_Preservation_Indigenous_Communities_in_the_Circumpolar_North
-* Granados García, P.L. and Ashley, C. 2023 ‘Preserving the intangible: The challenges and responsibilities of documenting material knowledge practices and skills through digital media’, in C. Palladino and G. Bodard (eds) _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_. London: Ubiquity Press. Available at: https://doi.org/10.5334/bcv.j.
 * Hollinger, R. Eric , John, Edwell et al. 2013. "Tlingit-Smithsonian Collaborations with 3D Digitization of Cultural Objects." _Museum Anthropology Review) 7(1-2): 201–253. Available: https://scholarworks.iu.edu/journals/index.php/mar/article/view/2173/4567
 * Terri Janke. 2020. “First Steps: Engaging with First People’s Cultural Expression and Knowledge.” Conference Paper. _ADA Forum_. Available: https://youtu.be/nR6Zzo2uLMc
 * Rebecca Kahn & Rainer Simon. 2023. “Skulls, skin and names: The ethics of managing heritage collections data online.” In: Palladino, C. and Bodard, G. (Eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage._ Pp. 205–224. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.k.
@@ -40,7 +40,6 @@ This session discusses some of the responsibilities and sensibilities that come 
 * Chijioke Okorie. 2023. “Digital treatment of African cultural heritage: Shifting landmarks and implications for copyright exceptions for archives in Nigeria.” In Palladino, C. & Bodard, G. (Eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_. Pp. 225–244. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.l.
 * Parks Canada (2022) Georgian Bay Islands National Park of Canada and Beausoleil Island National Historic Site of Canada Management Plan. https://parks.canada.ca/pn-np/on/georg/info/gestion-management/plan-2022
 * Parks Canada (2024) “Overview of the Indigenous Stewardship Policy” https://parks.canada.ca/agence-agency/aa-ia/politique-policy/apercu-overview
-* Mathilde Pavis & Andrea Wallace. 2022. “Recommendations on Digital Restitution and Intellectual Property Restitution.” Zenodo. https://doi.org/10.5281/zenodo.7305104.
 * Tonia Sutherland & Alyssa Purcell. 2021. “A Weapon and a Tool: Decolonizing Description and Embracing Redescription as Liberatory Archival Praxis.” _The International Journal ofInformation, Diversity, & Inclusion_ 5(1). Available: https://doi.org/10.33137/ijidi.v5i1.34669
 * Brigitte Vézina. 2020. “Ensuring Respect for Indigenous Cultures: A Moral Rights Approach.” _CIGI Papers_ No. 243 (May 2020). Available: https://www.cigionline.org/sites/default/files/documents/vezina-paper_1.pdf
 * Brigitte Vézina & Alexis Muscat. 2020. “Sharing Indigenous Cultural Heritage Online: An Overview of GLAM Policies.” _Creative Commons blog_, 8 August 2020. Available: https://creativecommons.org/2020/08/08/sharing-indigenous-cultural-heritage-online-an-overview-of-glam-policies/
