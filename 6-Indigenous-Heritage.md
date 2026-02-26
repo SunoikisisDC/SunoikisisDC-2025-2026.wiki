@@ -57,4 +57,8 @@ This session discusses some of the responsibilities and sensibilities that come 
 
 ## Exercise
 
-> tba
+Considering the issues and challenges discussed in this session, select and assess three digital projects that use digital technologies to record and make available Indigenous heritage and knowledge(s) online.
+1. Select three examples of projects working with Indigenous heritage and knowledge that are applying digital technologies and are available online.
+1. Assess them from the different perspectives and approaches discussed today, considering the FAIR and CARE principles but also access, representation, community involvement, funding etc.
+1. Based on your analysis, write a small review about them also considering the different stakeholder perspectives e.g. the developers, the community, and the global user.
+
