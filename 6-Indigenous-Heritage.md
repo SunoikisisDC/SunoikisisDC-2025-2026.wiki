@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/SE_VwtP7r2E
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/raw/main/slides/SunoikisisDC-spring-06-Indigenous-Heritage.pdf) (PDF)
 
 ## Outline
 
