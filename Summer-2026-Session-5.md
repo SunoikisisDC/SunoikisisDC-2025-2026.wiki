@@ -19,8 +19,8 @@
 
 ## Required readings
 
-- [https://doi.org/10.5334/johd.457](https://doi.org/10.5334/johd.457)
-- [https://doi.org/10.5334/johd.423](https://doi.org/10.5334/johd.423)
+- Fantoli, M., Boano, V.I., de Graaf, E. and Pellizzari di San Girolamo, C.C. (2026) ‘Wikidata as a Knowledge Base for People of the Greco-Roman World’, Journal of Open Humanities Data, 12(1), p. 21. Available at: https://doi.org/10.5334/johd.457.
+- Berti, M. (2025) ‘Linked Ancient Greek and Latin (LAGL) and Wikidata: Structuring and Reusing Data of Classical Literature’, Journal of Open Humanities Data, 11(1), p. 72. Available at: https://doi.org/10.5334/johd.423.
 
 ## Further readings
 
