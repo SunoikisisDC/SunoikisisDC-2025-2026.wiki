@@ -55,6 +55,14 @@ This session discusses some of the responsibilities and sensibilities that come 
 * [University of Melbourne Indigenous Knowledges Research Hub](https://unimelb.libguides.com/c.php?g=932536&p=6741079)
 * [Nwulite Obodo Open Data License](https://licensingafricandatasets.com/nwulite-obodo-license)
 
+### Examples of digital projects
+
+* [EMKP Completed projects](https://www.emkp.org/completed-projects/)
+* [Unesco Intangible Heritage Fund projects](https://ich.unesco.org/en/project)
+* [Canadian Geographic archaeology projects](https://canadiangeographic.ca/?s=archaeology)
+* [Mingei project](https://www.mingei-project.eu/index.html)
+* [Mukurtu](http://www.mukurtuarchive.org/)
+
 ## Exercise
 
 Considering the issues and challenges discussed in this session, select and assess some projects that use digital technologies to record and make available Indigenous heritage and knowledge(s) online.
