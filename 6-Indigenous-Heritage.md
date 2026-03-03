@@ -61,7 +61,7 @@ This session discusses some of the responsibilities and sensibilities that come 
 * [UNESCO Intangible Heritage Fund projects](https://ich.unesco.org/en/project)
 * [Canadian Geographic archaeology projects](https://canadiangeographic.ca/?s=archaeology)
 * [Mingei project](https://www.mingei-project.eu/index.html)
-* [Mukurtu CMS](http://www.mukurtuarchive.org/)
+* [Mukurtu CMS](http://www.mukurtu.org/)
 * [Heritage case studies in Arctic University of Norway](https://nva.sikt.no/filter?query=heritage+case+study)
 
 ## Exercise
