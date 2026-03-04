@@ -73,7 +73,7 @@ This session introduces the [EpiDoc](https://epidoc.stoa.org/) guidelines for en
    * The EpiDoc [Structure Quick Reference](https://svn.code.sf.net/p/epidoc/code/trunk/guidelines/msword/structure-cheatsheet.pdf) (PDF) will be a useful guide to encoding
    * For more detail, see EpiDoc Guidelines section on [Descriptive and Historical data](https://epidoc.stoa.org/gl/dev/app-allsupp.html)
    * If you want to see some examples of already marked-up inscriptions, you may visit [IGCyr](https://igcyr.unibo.it/), [IOSPE](https://iospe.kcl.ac.uk/) or [CGRN](http://cgrn.ulg.ac.be/).
-1. **At least**: Make notes on how the features you are encoding in EpiDoc would be handled in Wikidata, according to the recommendations that Anna Clara has shared or [this document](https://www.wikidata.org/wiki/Wikidata:WikiProject_IDEA/Inscriptions). If you can find them, suggest the properties or values (P-numbers/Q-numbers) in Wikidata you would use. **If you like**: you may create a basic entry for your inscription in Wikidata, and bring it along to discuss with your class next week.
+1. **At least**: Make notes on how the features you are encoding in EpiDoc would be handled in Wikidata, according to the example that Anna Clara has shared or [this document](https://www.wikidata.org/wiki/Wikidata:WikiProject_IDEA/Inscriptions). If you can find them, suggest the properties or values (P-numbers/Q-numbers) in Wikidata you would use. **If you like**: you may create a basic entry for your inscription in Wikidata, and bring it along to discuss with your class next week.
 
 ### Optional: Viewing, transforming, searching EpiDoc
 
