@@ -21,6 +21,7 @@ This session is one of several this semester to discuss issues relating to the u
 ## Further readings
 
 * Bohling, S. 2025. "Online dissemination of 3D bioarchaeological data: An exploration of ethics, user preferences, and contextualisation in an official digital repository setting." _Internet Archaeology_ 69. DOI: https://doi.org/10.11141/ia.69.9
+* Csoba DeHass, M. et al. 2025. ‘Ethical Considerations in the Use of 3D Technologies to Preserve and Perpetuate Indigenous Heritage.’ _American Antiquity_ 90(2), pp. 282–306. DOI: https://doi.org/10.1017/aaq.2024.82.
 * Denard, Hugh (2012). “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate) 57-71. Available: http://www.londoncharter.org/introduction.html
 * González-Ruibal, A. 2018. "Ethics of Archaeology." _Annual Review of Anthropology_ 47(1) 345-360. DOI: https://doi.org/10.1146/annurev-anthro-102317-045825
 * Heritalise. 2025. "State-of-the-Art Review: Digitisation of Cultural Heritage – Methodologies, Technologies and Best Practices." Available: https://heritalise-eccch.eu/download/state-of-the-art-review-digitisation-of-cultural-heritage-methodologies-technologies-and-best-practices/
