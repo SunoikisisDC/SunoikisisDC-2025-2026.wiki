@@ -31,9 +31,17 @@ This session is one of several this semester to discuss issues relating to the u
 
 ## Resources
 
-* [Open Heritage Statement](https://openheritagestatement.org/)
 * [CARE Principles](https://www.gida-global.org/care)
+* [Seville Principles](https://icomos.es/wp-content/uploads/2020/06/Seville-Principles-IN-ES-FR.pdf) (PDF)
 * [UK Heritage 3D Data at Risk](https://commons.wikimedia.org/wiki/Commons:UK_Heritage_3D_Data_at_Risk)
+* [WhoseKnowledge?](https://whoseknowledge.org/)
+* CHI's [Digital Lab Notebook](https://culturalheritageimaging.org/Technologies/Digital_Lab_Notebook/) (also discussed [here](https://www.youtube.com/watch?v=SdTGUXU75s0&t=3878s) [video])
+* [UNESCO Dive into Heritage](https://whc.unesco.org/en/dive-into-heritage)
+* European Commission, [eArchiving](https://digital-strategy.ec.europa.eu/en/news/earchiving-initiative-collaborates-digital-cultural-heritage-projects-preserve-3d-digital-material)
+* [Cultural Heritage Cloud](https://www.echoes-eccch.eu/founding-principles/)
+* [IIIF 3D Community Group](https://iiif.io/community/groups/3d/)
+* [GLAM 3D](https://glam3d.org/introduction)
+* [Open Heritage Statement](https://openheritagestatement.org/)
 * [Ethical Responsibilities and 3D Practices in Cultural Heritage](https://github.com/SAS-DHRH/EthicalResponsibilities3D/wiki)
 
 ## Exercise
