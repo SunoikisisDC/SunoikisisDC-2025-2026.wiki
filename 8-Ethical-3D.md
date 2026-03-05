@@ -20,7 +20,11 @@ This session is one of several this semester to discuss issues relating to the u
 
 ## Further readings
 
-* tba
+* Bohling, S. 2025. "Online dissemination of 3D bioarchaeological data: An exploration of ethics, user preferences, and contextualisation in an official digital repository setting." _Internet Archaeology_ 69. DOI: https://doi.org/10.11141/ia.69.9
+* González-Ruibal, A. 2018. "Ethics of Archaeology." _Annual Review of Anthropology_ 47(1) 345-360. DOI: https://doi.org/10.1146/annurev-anthro-102317-045825
+* Heritalise. 2025. "State-of-the-Art Review: Digitisation of Cultural Heritage – Methodologies, Technologies and Best Practices." Available: https://heritalise-eccch.eu/download/state-of-the-art-review-digitisation-of-cultural-heritage-methodologies-technologies-and-best-practices/
+* Richards-Rissetto, H. 2022. “Technological Challenges to Practicing 3D Ethics in Archaeology”. In _Digital Heritage and Archaeology in Practice: Data, Ethics, and Professionalism._ editors E. Watrall and L. Goldstein, pp.163-193. University of Florida Press.
+* Richards-Rissetto, H., & Von Schwerin, J. 2017. "A catch 22 of 3D data sustainability: Lessons in 3D archaeological data management & accessibility." _Digital Applications in Archaeology and Cultural Heritage_ 6, 38–48. DOI: https://doi.org/10.1016/j.daach.2017.04.005
 
 ## Resources
 
