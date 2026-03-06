@@ -20,6 +20,7 @@ This session introduces the use of virtual reality (VR) and virtual environments
 
 ## Further readings
 
+* Bruce, Fergus, Pittock, Murray & Liu, Haoran. 2024. _Museums in the Metaverse: Audiences and Impact Report_. University of Glasgow. Available: https://www.gla.ac.uk/media/Media_1138224_smxx.pdf
 * Collar, Anna and Eve, Stuart James. 2021. "Fire for Zeus: using Virtual Reality to explore meaning and experience at Mount Kasios." _World Archaeology_ 52.3, 521-538. Available: https://doi.org/10.1080/00438243.2021.1920458
 * Jeremy Huggett. 2020. "Virtually Real or Really Virtual: Towards a Heritage Metaverse." _Studies in Digital Heritage_ 4(1), 1–15. Available: https://doi.org/10.14434/sdh.v4i1.26218
 * Akrivi Katifori, Maria Roussou, Sara Perry, George Drettakis, Sebastian Vizcay, and Julien Philip. 2018. "The EMOTIVE Project-Emotive Virtual Cultural Experiences through Personalized Storytelling." In Cira@ euromed, pp. 11-20. Available: http://vcg.isti.cnr.it/Publications/2018/%20RPCMPDV18/paper2.pdf
