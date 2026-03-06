@@ -12,7 +12,13 @@
 
 ## Outline
 
-> tba
+This session introduces the use of virtual reality (VR) and virtual environments in cultural heritage, including museology and archaeology. We begin with a theoretical introduction to some of the key concepts, framing the use of VR tools and platforms, and linking back to sessions earlier this semester on types of archaeological and heritage data, 3D imaging and modelling. The core of the presentation includes case studies on virtual museums, including the [Museums in the Metaverse](https://www.gla.ac.uk/research/az/museumsmetaverse/) project, and virtual archaeology, such as the use of VR to explore reconstructed ancient Greek temple sanctuaries. We discuss issues and approaches to projects in this area, and offer a practical exercise involving exploring and critiquing examples of heritage data presented through VR or other gaming environments.
+
+- this session is about vr and ch
+- theoretical + framing intro
+- bridging archaeological data and 3D materials (flashback to earlier sessions)
+- case studies on virtual museums and virtual archaeology
+- discuss case studies and exercise
 
 ## Required readings
 
