@@ -6,7 +6,7 @@
 
 **Convenors**: Juliette Quatre (University of London), Lynn Verschuren (University of Glasgow)
 
-**Youtube link**: tba
+**Youtube link**: https://youtu.be/KrH7Qs5ZntI
 
 **Slides**: tba
 
