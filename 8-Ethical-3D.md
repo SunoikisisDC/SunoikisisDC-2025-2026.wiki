@@ -16,16 +16,15 @@ This session is one of several this semester to discuss issues relating to the u
 
 ## Required readings
 
-* tba
+* Bohling, S. 2025. "Online dissemination of 3D bioarchaeological data: An exploration of ethics, user preferences, and contextualisation in an official digital repository setting." _Internet Archaeology_ 69. DOI: https://doi.org/10.11141/ia.69.9
+* Rebecca Kahn & Rainer Simon. 2023. “Skulls, skin and names: The ethics of managing heritage collections data online.” In: Palladino, C. and Bodard, G. (Eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage._ Pp. 205–224. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.k.
 
 ## Further readings
 
-* Bohling, S. 2025. "Online dissemination of 3D bioarchaeological data: An exploration of ethics, user preferences, and contextualisation in an official digital repository setting." _Internet Archaeology_ 69. DOI: https://doi.org/10.11141/ia.69.9
 * Csoba DeHass, M. et al. 2025. ‘Ethical Considerations in the Use of 3D Technologies to Preserve and Perpetuate Indigenous Heritage.’ _American Antiquity_ 90(2), pp. 282–306. DOI: https://doi.org/10.1017/aaq.2024.82.
 * Denard, Hugh (2012). “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate) 57-71. Available: http://www.londoncharter.org/introduction.html
 * González-Ruibal, A. 2018. "Ethics of Archaeology." _Annual Review of Anthropology_ 47(1) 345-360. DOI: https://doi.org/10.1146/annurev-anthro-102317-045825
 * Heritalise. 2025. "State-of-the-Art Review: Digitisation of Cultural Heritage – Methodologies, Technologies and Best Practices." Available: https://heritalise-eccch.eu/download/state-of-the-art-review-digitisation-of-cultural-heritage-methodologies-technologies-and-best-practices/
-* Rebecca Kahn & Rainer Simon. 2023. “Skulls, skin and names: The ethics of managing heritage collections data online.” In: Palladino, C. and Bodard, G. (Eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage._ Pp. 205–224. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.k.
 * Chijioke Okorie. 2023. “Digital treatment of African cultural heritage: Shifting landmarks and implications for copyright exceptions for archives in Nigeria.” In Palladino, C. & Bodard, G. (Eds.), _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_. Pp. 225–244. London: Ubiquity Press. DOI: https://doi.org/10.5334/bcv.l.
 * Papadopoulos, C., Gillikin Schoueri, K., & Schreibman, S. (2025). "And Now What? Three-Dimensional Scholarship and Infrastructures in the Post-Sketchfab Era." _Heritage_ 8(3), 99. DOI: https://doi.org/10.3390/heritage8030099
 * Richards-Rissetto, H. 2022. “Technological Challenges to Practicing 3D Ethics in Archaeology”. In _Digital Heritage and Archaeology in Practice: Data, Ethics, and Professionalism._ editors E. Watrall and L. Goldstein, pp.163-193. University of Florida Press. Offprint available: https://www.researchgate.net/publication/367300210_Technological_Challenges_to_Practicing_3D_Ethics_in_Archaeology
