@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/NHHwjXxp_qQ
 
-**Slides**: tba
+**Slides**: [Combined slides](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/raw/main/slides/SunoikisisDC-spring-08-Ethics-Paradata.pdf) (PDF)
 
 ## Outline
 
