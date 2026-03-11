@@ -47,4 +47,22 @@ This session is one of several this semester to discuss issues relating to the u
 
 ## Exercise
 
-> tba
+Look at examples of models from more than one of these 3D Repositories:
+
+* [Sketchfab](https://sketchfab.com/search?category=cultural-heritage-history&type=models)
+* [Pure3D](https://editions.pure3d.eu/editions.html)
+* [Open Heritage 3D](https://openheritage3d.org/)
+* [Global Digital Heritage](https://globaldigitalheritage.org/search/)
+* [Iconem](https://app.iconem.com/)
+
+Compare similar 3D model publication pages from these online platforms and review available contextual information (metadata & paradata). Is it clear:
+
+* How the 3D data was captured/collected/created?
+* What legal and ethical considerations are relevant to the subject?
+* How long this resource will be available?
+* How well optimised is the 3D asset? (download speed/file size)
+
+What do you think would be a ‘best case scenario’ for documentation of:
+
+1. a 3D data package?
+1. a 3D publication page?
