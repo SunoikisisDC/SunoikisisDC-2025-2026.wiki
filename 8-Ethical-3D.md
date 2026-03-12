@@ -64,5 +64,5 @@ Compare similar 3D model publication pages from these online platforms and revie
 
 What do you think would be a ‘best case scenario’ for documentation of:
 
-1. a 3D data package?
+1. an archival 3D data package?
 1. a 3D publication page?
