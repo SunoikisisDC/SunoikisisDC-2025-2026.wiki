@@ -2,7 +2,7 @@
 
 ## SunoikisisDC Digital Approaches to Cultural Heritage: Session 8
 
-**Date**: Thursday March 12, 2026. 16:00-17:30 GMT.
+**Date**: Thursday 12th March 2026. 16:00-17:30 GMT.
 
 **Convenors**: Thomas Flynn (Digital Heritage Consulting), Alicia Walsh (Leiden University)
 
