@@ -8,7 +8,7 @@
 
 **Youtube link**: https://youtu.be/KrH7Qs5ZntI
 
-**Slides**: tba
+**Slides**: [combined slides](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/slides/SunoikisisDC-spring-09-VR.pdf) (PDF)
 
 ## Outline
 
