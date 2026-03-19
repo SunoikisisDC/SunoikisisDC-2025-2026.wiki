@@ -38,6 +38,7 @@ This session introduces the use of virtual reality (VR) and virtual environments
 
 ## Resources
 
+* [Museums in the Metaverse](https://www.gla.ac.uk/research/az/museumsmetaverse/)
 * [Swedish Pompeii Project](https://www.pompejiprojektet.se/)
 * [Iconem](https://iconem.fr/)
 * [Archaeology games at Itchio](https://itch.io/search?q=archaeology)
