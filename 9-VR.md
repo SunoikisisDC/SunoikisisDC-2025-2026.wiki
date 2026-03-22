@@ -46,4 +46,13 @@ This session introduces the use of virtual reality (VR) and virtual environments
 
 ## Exercise
 
-> tba
+1. Take a look at either the [Arch of Palmyra](https://sketchfab.com/3d-models/palmyre-arche-c4a136bd27f94bcaa4502079c40b158c), the [Tetrapylon of Palmyra](https://sketchfab.com/3d-models/tetrapylon-of-palmyra-beforeafter-c17bc13761904764a7ab21e8d02b75f5) or some of the other 3D models in the [Iconem Sketchfab channel](https://sketchfab.com/iconem/models), and explore the model in the Sketchfab interface, paying attention to the annotations and the choice of visualisation features to represent the state of preservation and reconstruction of the model.
+1. If you have access to a VR headset or a "Cardboard" headset or attachment, use the VR mode in Sketchfab to explore the model, and note how the experience differs from normal screen use.
+1. Has the model or its indications of certainty and damage been designed with VR users in mind, as far as you can see?
+1. What other metadata or paradata can you find about your chosen model? For example:
+    1. How was the model created? Scanning (e.g. photogrammetry); modelling (e.g. CAD); or a combination?
+    1. Author, date, designers and programmers, other contributors to the model?
+    1. Source of the design of missing parts (the "ghost" elements of the arch or tetrapylon, for instance)?
+    1. Rationale for or sources behind any other decisions made in the design of the model?
+    1. Licensing information on the models or the underlying imagery?
+1. Are there any ethical or CARE issues involved in the creation and dissemination of models of endangered heritage such as this? Is there any indication that the project team have addressed these?
