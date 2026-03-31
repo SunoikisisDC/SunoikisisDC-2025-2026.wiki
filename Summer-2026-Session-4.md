@@ -144,12 +144,13 @@ filter(?label="Troy"@en)
 3. Upload your TEI XML document: click on 'New' (top left) ![new](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/recogito1.jpg)
 4. Double click on the file in the list to open it
 5. Click on highlighted words/phrases to review/edit the semantic markup
-    - ...Recogito fails to recognize entities. Why?
+    - ...Recogito fails to recognize our entities. Why?
 6. Click on the 'Search' button and search for a lemmatized/normalized form of the name (e.g.: *Troiae* → *Troia* or *Troy*; *Laviniaque* → *Lavinium*)
 7. Once finished, click on the 'Download' button on the top horizontal menu and choose 'TEI/XML' as format (last row, 'Annotated document / TEI / TEI/XML')
 8. Open the downloaded TEI file with your XML editor: is the `ref` markup strategy the same of our TEI file?
 
-*Note*: We won't be using the TEI file you downloaded from Recogito for the rest of this exercise, because it is encoded differently.
+*Note*: We won't be using the TEI file you downloaded from Recogito for the rest of this exercise, because it is encoded differently. We will continue using our `aen_incomplete.xml` file.
+
 
 #### What to do if anything goes wrong
 
@@ -199,9 +200,9 @@ Italia   | VIAF     | <http://viaf.org/viaf/152361066>
 
 #### What to do if anything goes wrong
 
-Download the ['complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml) of the TEI XML file, in which all URIs have been included, so you are ready for the next steps.
-    - Use the 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png), top right
-    - Please note in which folder you are downloading this file. You can replace the previous version and resume work from the 'complete' file
+- Download the ['complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml) of the TEI XML file, in which all URIs have been included, so you are ready for the next steps
+    - Use the top-right 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
+    - Please note in which folder you are downloading this file. You can replace the previous version and resume work from the 'complete' file for the next steps
 
 
 
@@ -223,7 +224,7 @@ You upload the updated TEI XML file to the website <https://summer-lod.fusi-soft
 
 #### Why you are doing it
 
-The [website](https://summer-lod.fusi-soft.com/) starts from a default version of our TEI XML file, that it finds in its server, but you may provide it with your own version.
+The [website](https://summer-lod.fusi-soft.com/) already includes a default version of our TEI XML file, but you may provide it with your own version (thus mimicking a real-world workflow).
 
 #### How to do it
 
@@ -258,7 +259,7 @@ To see the typical XML → XSLT → HTML pipeline in action.
 
 #### What to do if anything goes wrong
 
-This step is not directly relevant to LOD: just skip to the next step.
+This step is not directly relevant to LOD: if things don't go your way, just skip to the next step.
 
 
 
@@ -269,7 +270,7 @@ This step is not directly relevant to LOD: just skip to the next step.
 
 #### What you are doing
 
-You run the "Parse XML entities" function of the [website](https://summer-lod.fusi-soft.com/), which pulls data about our entities from the Semantic Web (namely, from DBPedia: this is why in our exercise only the DBPedia URI was mandatory, and other URIs were optional).
+You run the "Parse XML entities" function of the [website](https://summer-lod.fusi-soft.com/), which pulls data about our entities from the Semantic Web (namely, from DBPedia: this is why in our exercise only the DBPedia URI was mandatory, while other URIs were optional).
 
 #### Why you are doing it
 
@@ -277,10 +278,10 @@ So you can see the power of LOD in action!
 
 #### How to do it
 
-1. Click on the *Parse XML entities* button: ![parse XML entities](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-parse.jpg)
+1. Click on the *Parse XML entities* button ![parse XML entities](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-parse.jpg)
 2. Check the entities list in the new window that has appeared just above the map
-3. Click on the *Fly to this location* button in the Lavinium row (or in any other row of a place) ![fly to this location](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-fly.jpg) and check the map. Where does the geographical information (latitude, longitude) come from? Is it encoded in the TEI XML file?
-4. Click on the *View details* button for each entity ![view details](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-info.jpg) and check the *Details* window that appears. Where does this information come from? Is it encoded in the TEI XML file?
+3. Click on the *Fly to this location* button ![fly to this location](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-fly.jpg) in the Lavinium row (or in any other row of a place) and check the map. Where does the geographical information (latitude, longitude) come from? Is it encoded in the TEI XML file?
+4. Click on the *View details* button ![view details](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-info.jpg) for each entity and check the *Details* window that appears. Where does this information come from? Is it encoded in the TEI XML file?
 5. Switch the language of the abstract in the dropdown menu
 6. Does the system show any geographical information for people (Juno)? Why?
 
