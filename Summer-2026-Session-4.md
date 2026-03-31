@@ -39,7 +39,7 @@ This is the base file that you will connect with LOD entities in the next steps.
 
 #### How to do it
 
-1. Download the [Stage 1 version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_stage1.xml) of the TEI XML file: use the 'download raw data' button ![download button](![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)), top right
+1. Download the [Stage 1 version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_stage1.xml) of the TEI XML file: use the 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png), top right
 2. Save the file in a folder of your computer where you will be able to find it later
 3. Open it with your XML editor to check that the download worked
 4. Keep it open in your XML editor, for the next step
