@@ -88,88 +88,6 @@ This is the base file that you will connect with LOD entities in the next steps.
 You need this starting file for the next steps. So call on us instructors, and we'll help you to download it.
 
 
-<!--
-
-### Step 2
-
-#### What you are doing
-
-You are adding the TEI markup relative to people (Picasso, Braque) <!--and places (Paris)--> where it is missing.
-
-With this markup, in the `<teiHeader>` we 'define' people <!--and places-- (with `<person>` and `<place>` elements respectively)--> (with `<person>` elements). Then, in the `<text>`, when we find the name of a person (e.g. in the sentence `Die Auffassung beispielsweise Picasso, Braque...`), then we mark that name with `<name>` and a `@ref` attribute that points to the definition of the relevant `<person>` in the `<tehiHeader>`.
-
-More specifically:
-
-- The `<teiHeader> / <fileDesc> / <listPerson> / <person>` element for ***Picasso*** is already in the file
-    - ***You add*** the `<teiHeader> / <fileDesc> / <listPerson> / <person>` element for ***Braque*** (without the actual LOD URIs from DBPedia and VIAF, at this step)
-<!--- The `<teiHeader> / <fileDesc> / <listPlace> / <place>` element for ***Paris***-->
-- The `<text> / <body> / ... / <name>` elements for Picasso and Braque <!--Picasso, Braque and Paris--> in the ***English*** translation are already in the file
-    - ***You add*** the `<text> / <body> / ... / <name>` elements for Picasso and Braque <!--Picasso, Braque and Paris--> in the ***German*** original text
-
-
-#### Why you are doing it
-
-Because this 'internal' semantic markup strategy, pointing from `<name>` to `<person>` <!--or `<place>`--> *within* your TEI document, is a common practice. 
-
-A side note: the markup you are creating can be defined as 'semantic', since it refers to entities of the (supposedly) real world (people, places etc.). Yet, it's not yet connected to the Semantic Web (LOD) *external* to your document. For this, you need to link our `<person>` <!--and `<place>`--> elements to the Semantic Web by using LOD URIs: you will do this in the next steps.
-
-
-
-
-#### How to do it
-
-##### Step 2/A
-
-1. Open your initial TEI XML document
-2. Scroll down to `<teiHeader> / <fileDesc> / <listPerson> / <person xml:id="p_picasso_pablo">`
-3. Take a look at the markup strategy (ask us any questions)
-4. Create another `<person>` element for Georges Braque just after the one for Pablo Picasso (where the comment `<!-- insert-braque-person-element-after-this-comment -->` is). Use the Picasso `<person>` element as a model (copy/paste, then edit)
-5. As value of the `@xml:id` attribute of `<person>`, use: `xml:id="p_braque_georges"` (`id`'s are arbitrary, but the `<name>` element further down in the TEI file will point to this specific `xml:id`)
-6. Type the relevant textual content into the `<forename>` and `<surname>` elements for Georges Braque
-7. As you see, the `<idno>` elements include placeholders (`insert-...-here`). Leave them as they are, since we'll replace those placeholders in the next steps:
-
-```
-            <idno type="dbpedia">insert-dbpedia-uri-here</idno>
-            <idno type="VIAF">insert-viaf-id-here</idno>
-```
-
-- → Save the XML file
-
-
-##### Step 2/B
-
-1. Scroll down to the `<text> / <body> / ... / <name>` elements for Picasso and Braque in the *English* translation. The relevant text is: "The view, for example, of Picasso, Braque, and today's School of Paris"
-2. Note the markup strategy (ask us any questions)
-3. Apply the same markup to the corresponding *German* original text (use the markup in the English translation as model; copy/paste tags, then edit ***if*** needed). The relevant text is: "Die Auffassung beispielsweise bei Picasso, Braque und den jetzigen Parisern"
-4. Topic for discussion: in the original German text, Klee does not say "and today's school from Paris" but
-"und den jetzigen Parisern" (literally, "and today's Parisians"), i. e. the group of inhabitants/people, not the city *per se*. Should our semantic markup point to a `<persGroup>` (as we do in the German text) or a `<place>` element (as we do in the English translation)? Why?
-5. Save the XML file
-
-
-
-
-
-#### Shorter/longer version
-
-Longest version
-: Insert both `<person>` (step 2/A) and `<name>` (step 2/B) elements
-
-Shorter version
-: Only insert one of them, i.e. either  `<person>` (step 2/A) *or* one of the `<name>` elements (step 2/B)
-
-Shortest version
-: Skip this step and see *What to do if anything goes wrong* below
-
-
-
-#### What to do if anything goes wrong
-
-Download the [Step 2 version](xml/step02/klee.xml) of the TEI XML file (`right click / save as`), in which all `<person>` and `<name>` markup has been already included, so you are ready for the next steps.
-
-Please note where you downloaded this file. You can replace the previous version.
-
-
--->
 
 
 
@@ -199,14 +117,14 @@ Italy    | *Italia*   | place  | DBPedia      | VIAF
 So, in the next steps, you can replace the "§" placeholders with the relevant URIs in the TEI XML file (thus linking our 'internal' semantic markup, i. e. `<personName> → <person>` and `<placeName> → <place>`, to the Semantic Web).
 
 
-#### How to do it
-
-#### Manually, via DBPedia lookup (recommended for this exercise)
+#### How to do it (3 approaches)
+ 
+#### 1. Manually, via DBPedia lookup (recommended for this exercise)
 
 1. Use the search function in <https://lookup.dbpedia.org/>
     - You will see that DBPedia URIs look like `https://dbpedia.org/resource/School_of_Paris`
 
-##### Geek approach (SPARQL)
+##### 2. Geek approach (SPARQL)
 
 1. Go to <https://dbpedia.org/sparql>
 2. Paste a SPARQL query like this, after replacing `Paris` with the 'label' you are searching, and hit 'Execute Query':
@@ -219,7 +137,7 @@ filter(?label="Paris"@en)
 }
 ```
 
-##### "Production" approach: Recogito
+##### 3. "Production" approach: Recogito
 
 1. Use a NER (Named Entity Recognition) tool such as [Recogito](https://recogito.pelagios.org)
 2. Register by creating a free account, or login
@@ -231,6 +149,7 @@ filter(?label="Paris"@en)
 7. Once finished, click on the 'Download' button on the top horizontal menu and choose 'TEI/XML' as format (last row, 'Annotated document / TEI / TEI/XML')
 8. Open the downloaded TEI file with your XML editor: is the `ref` markup strategy the same of our TEI file?
 
+*Note*: We won't be using the TEI file you downloaded from Recogito for the rest of this exercise, because it is encoded differently.
 
 #### What to do if anything goes wrong
 
