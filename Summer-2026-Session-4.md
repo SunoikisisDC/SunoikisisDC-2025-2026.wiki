@@ -25,3 +25,25 @@ The lesson includes two parts: (1) a theoretical introduction to LOD and (2) a h
 ## Resources
 
 ## Exercise
+
+### Step 1
+
+#### What you are doing
+
+You start from a TEI XML file of the *incipit* of the *Aeneid*, in which Troy, Italy, the shores of Lavinium and Juno (person) are mentioned, but in which the semantic markup regarding places and people is incomplete.
+
+
+#### Why you are doing it
+
+This is the base file that you will connect with LOD entities in the next steps. The scenario we are mimicking is a very common one: imagine that, in your research project, you have a TEI-encoded text that you want to enrich with semantic markup.
+
+#### How to do it
+
+1. Download the [Stage 1 version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_stage1.xml) of the TEI XML file: use the 'download raw data' button ![download button](data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png), top right
+2. Save the file in a folder of your computer where you will be able to find it later
+3. Open it with your XML editor to check that the download worked
+4. Keep it open in your XML editor, for the next step
+
+### What to do if anything goes wrong
+
+You need this starting file for the next steps. So call on us instructors, and we'll help you to download it.
