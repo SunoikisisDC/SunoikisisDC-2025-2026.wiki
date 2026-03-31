@@ -48,8 +48,9 @@ The lesson includes two parts: (1) a theoretical introduction to LOD and (2) a h
 
 ## Resources
 
-- Companion software on D. Fusi's website
-    - https://summer-lod.fusi-soft.com/
+- Tools online
+    - [Companion software on D. Fusi's website](https://summer-lod.fusi-soft.com)
+    - [Recogito NER](https://recogito.pelagios.org)
 - General LOD resources
     - https://www.dbpedia.org/
     - https://www.wikidata.org/
@@ -57,8 +58,8 @@ The lesson includes two parts: (1) a theoretical introduction to LOD and (2) a h
 - Specific on Digital Classics
     - https://pelagios.org/
     - https://github.com/lawdi
-    - [LAWD Cataloque (on a Google Docs spreadsheet)](https://docs.google.com/spreadsheets/d/1aAssGGswX2WNMllV4kMYexBGS8miCywbW5XdcIeE22c/edit?gid=1033348216#gid=1033348216)
     - https://ics.sas.ac.uk/ics-digital/linked-open-data
+    - [LAWD Cataloque (on a Google Docs spreadsheet)](https://docs.google.com/spreadsheets/d/1aAssGGswX2WNMllV4kMYexBGS8miCywbW5XdcIeE22c/edit?gid=1033348216#gid=1033348216)
 
 
 
