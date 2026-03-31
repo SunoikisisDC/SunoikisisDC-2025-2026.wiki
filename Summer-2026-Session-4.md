@@ -223,7 +223,7 @@ filter(?label="Paris"@en)
 
 1. Use a NER (Named Entity Recognition) tool such as [Recogito](https://recogito.pelagios.org)
 2. Register by creating a free account, or login
-3. Upload your TEI XML document: click on 'New' (top left) ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/recogito1.jpg){height=40}
+3. Upload your TEI XML document: click on 'New' (top left) ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/recogito1.jpg)
 4. Double click on the file in the list to open it
 5. Click on highlighted words/phrases to review/edit the semantic markup
     - ...Recogito fails to recognize entities. Why?
@@ -310,8 +310,8 @@ The [website](https://summer-lod.fusi-soft.com/) starts from a default version o
 
 1. Make sure that you have a working, valid and complete TEI XML file
 2. If you're not sure, or if anything is wrong or missing in your TEI XML file, download the ['complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml)
-3. Visit the website <https://summer-lod.fusi-soft.com> and locate the button bar, just behind the XML and XSLT code windows: ![button bar](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-all.jpg){height=25}
-4. Upload the updated TEI XML file by clicking on the *Load XML from file* button: ![load from XML button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-upload-xml.jpg){height=20}
+3. Visit the website <https://summer-lod.fusi-soft.com> and locate the button bar, just behind the XML and XSLT code windows: ![button bar](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-all.jpg)
+4. Upload the updated TEI XML file by clicking on the *Load XML from file* button: ![load from XML button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-upload-xml.jpg)
 
 
 #### What to do if anything goes wrong
@@ -334,7 +334,7 @@ To see the typical XML → XSLT → HTML pipeline in action.
 
 #### How to do it
 
-1. Click on the *Transform XML with XSLT* button: ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-transform.jpg){height=20}
+1. Click on the *Transform XML with XSLT* button: ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-transform.jpg)
 2. Check the visualization that appears in the *HTML* window of the [companion app](https://summer-lod.fusi-soft.com/)
 
 #### What to do if anything goes wrong
@@ -358,10 +358,10 @@ So you can see the power of LOD in action!
 
 #### How to do it
 
-1. Click on the *Parse XML entities* button: ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-parse.jpg){height=20}
+1. Click on the *Parse XML entities* button: ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-parse.jpg)
 2. Check the entities list in the new window that has appeared just above the map
-3. Click on the *Fly to this location* button in the Lavinium row (or in any other row of a place) ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-fly.jpg){height=20} and check the map. Where does the geographical information (latitude, longitude) come from? Is it encoded in the TEI XML file?
-4. Click on the *View details* button for each entity ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-info.jpg){height=20} and check the *Details* window that appears. Where does this information come from? Is it encoded in the TEI XML file?
+3. Click on the *Fly to this location* button in the Lavinium row (or in any other row of a place) ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-fly.jpg) and check the map. Where does the geographical information (latitude, longitude) come from? Is it encoded in the TEI XML file?
+4. Click on the *View details* button for each entity ![](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-info.jpg) and check the *Details* window that appears. Where does this information come from? Is it encoded in the TEI XML file?
 5. Switch the language of the abstract in the dropdown menu
 6. Does the system show any geographical information for people (Juno)? Why?
 
