@@ -20,9 +20,44 @@ The lesson includes two parts: (1) a theoretical introduction to LOD and (2) a h
 
 ## Required readings
 
+### General introductions to the LOD
+
+- Berners-Lee T., *Weaving the Web*, Harper 1999
+- Jonathan Blaney, *Introduction to the Principles of Linked Open Data*, Programming Historian 6 (2017), https://doi.org/10.46430/phen0068
+
+### Specifically on LOD for Digital Classics
+
+- Fantoli, Margherita / Boano, Valeria Irene / de Graaf, Evelien / Pellizzari di San Girolamo, Camillo Carlo, *Wikidata as a Knowledge Base for People of the Greco-Roman World*, 2026. https://doi.org/10.5334/johd.457
+- Cayless, Hugh A.. *Sustaining Linked Ancient World Data*. In *Digital Classical Philology: Ancient Greek and Latin in the Digital Revolution*, edited by Monica Berti, Berlin, Boston: De Gruyter Saur, 2019, pp. 35-50. https://doi.org/10.1515/9783110599572-004
+
+
 ## Further readings
 
+### General introductions to the LOD
+
+- Wood D., Zaidman M., Ruth L., Hausenblas M., *Linked Data: Structured data on the Web*, foreword by Tim Berners-Lee, 2014
+- Allemang D., Hendler J. – Semantic Web for the Working Ontologist: Effective Modeling in RDFS and OWL – 2011
+- Passin Th. B., *Explorer’s Guide to the Semantic Web*, Greenwich 2004
+- Antoniou G., van Harmelen F., *A Semantic Web Primer*, 2003
+
+
+### Specifically on LOD for Digital Classics
+
+- *Current Practice in Linked Open Data for the Ancient World*. Editors: Thomas Elliott, Sebastian Heath, John Muccigrosso. ISAW Papers 7 (2014). http://doi.org/2333.1/gxd256w7
+
+
+
 ## Resources
+
+- General LOD resources
+    - https://www.dbpedia.org/
+    - https://www.wikidata.org/
+    - https://lod-cloud.net/
+- Specific on Digital Classics
+    - https://pelagios.org/
+    - https://github.com/lawdi
+    - https://docs.google.com/spreadsheets/d/1aAssGGswX2WNMllV4kMYexBGS8miCywbW5XdcIeE22c/edit?gid=1033348216#gid=1033348216
+https://ics.sas.ac.uk/ics-digital/linked-open-data
 
 ## Exercise
 
