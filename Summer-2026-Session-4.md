@@ -119,7 +119,7 @@ So, in the next steps, you can replace the "§" placeholders with the relevant U
 
 #### How to do it (3 approaches)
  
-#### 1. Manually, via DBPedia lookup (recommended for this exercise)
+#### 1. Manually, with 'DBPedia lookup' (recommended for this exercise)
 
 1. Use the search function in <https://lookup.dbpedia.org/>
     - You will see that DBPedia URIs look like `http://dbpedia.org/resource/Troy`
@@ -137,10 +137,10 @@ filter(?label="Troy"@en)
 }
 ```
 
-##### 3. "Production" approach: Recogito
+##### 3. 'Production' approach: Recogito
 
 1. Use a NER (Named Entity Recognition) tool such as [Recogito](https://recogito.pelagios.org)
-2. Register by creating a free account, or login
+2. Register by creating a free account, then login
 3. Upload your TEI XML document: click on 'New' (top left) ![new](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/recogito1.jpg)
 4. Double click on the file in the list to open it
 5. Click on highlighted words/phrases to review/edit the semantic markup
