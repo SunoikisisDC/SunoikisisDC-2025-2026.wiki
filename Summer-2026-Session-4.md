@@ -114,7 +114,7 @@ Italy    | *Italia*   | place  | DBPedia      | VIAF
 
 #### Why you are doing it
 
-So, in the next steps, you can replace the "§" placeholders with the relevant URIs in the TEI XML file (thus linking our 'internal' semantic markup, i. e. `<personName> → <person>` and `<placeName> → <place>`, to the Semantic Web).
+So, in the next steps, you can replace the "§" placeholders with the relevant URIs in the TEI XML file (thus linking our 'internal' semantic markup to the Semantic Web).
 
 
 #### How to do it (3 approaches)
@@ -122,18 +122,18 @@ So, in the next steps, you can replace the "§" placeholders with the relevant U
 #### 1. Manually, via DBPedia lookup (recommended for this exercise)
 
 1. Use the search function in <https://lookup.dbpedia.org/>
-    - You will see that DBPedia URIs look like `https://dbpedia.org/resource/School_of_Paris`
+    - You will see that DBPedia URIs look like `http://dbpedia.org/resource/Troy`
 
 ##### 2. Geek approach (SPARQL)
 
 1. Go to <https://dbpedia.org/sparql>
-2. Paste a SPARQL query like this, after replacing `Paris` with the 'label' you are searching, and hit 'Execute Query':
+2. Paste a SPARQL query like this, after replacing `Troy` with the 'label' you are searching, and hit 'Execute Query':
 
-```
+```sparql
 SELECT ?uri ?label
 WHERE {
 ?uri rdfs:label ?label .
-filter(?label="Paris"@en)
+filter(?label="Troy"@en)
 }
 ```
 
