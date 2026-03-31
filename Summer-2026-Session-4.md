@@ -78,7 +78,7 @@ This is the base file that you will connect with LOD entities in the next steps.
 #### How to do it
 
 1. Download the ['incomplete' file](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_incomplete.xml) of the TEI XML file
-    - Use the 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png), top right
+    - Use the top-right 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
 2. Save the file in a folder of your computer where you will be able to find it later
 3. Open it with your XML editor to check if the download worked
 4. Keep it open in your XML editor, for the next step
@@ -182,7 +182,7 @@ So the semantic markup of your TEI XML file is actually linked to the Semantic W
 
 Entity   | URI      | URI
 ---      | ---      | ---
-Iuno     | DBPedia  | <http://dbpedia.org/resource/Pablo_Picasso>
+Iuno     | DBPedia  | <http://dbpedia.org/resource/Juno_(mythology)>
 Iuno     | Wikidata | <http://www.wikidata.org/entity/Q125046>
 Iuno     | VIAF     | <http://viaf.org/viaf/47558229>
 Iuno     | D-NB     | <http://d-nb.info/gnd/118800574>
