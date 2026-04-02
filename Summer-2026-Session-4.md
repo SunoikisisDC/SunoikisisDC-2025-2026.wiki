@@ -248,7 +248,7 @@ Call on us.
 
 #### What you are doing
 
-You re-generate the HTML visualization based on your updated XML, and the XSLT.
+You generate the HTML visualization based on your updated XML, and the XSLT.
 
 #### Why you are doing it
 
@@ -257,7 +257,7 @@ To see the typical XML → XSLT → HTML pipeline in action.
 #### How to do it
 
 1. Click on the *Transform XML with XSLT* button: ![transform XML with XSLT](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-transform.jpg)
-2. Check the visualization that appears in the *HTML* window of the [website](https://summer-lod.fusi-soft.com/)
+2. Check the visualization that appears in the *HTML* box of the [website](https://summer-lod.fusi-soft.com/), behind the source code and the ![button bar](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-all.jpg)
 
 #### What to do if anything goes wrong
 
