@@ -36,10 +36,10 @@ The final module focuses on EVT (Edition Visualization Technology). Through a re
 1. EVT 3 
 * home page: http://evt.labcd.unipi.it/ 
 * source code repository: https://github.com/evt-project/evt-viewer-angular.
-1. Chiara Martignano. «DSETools (Catalogue of Software Tools for Digital Scholarly Editing)». Zenodo, 12 January 2026. https://doi.org/10.5281/zenodo.18211572.
-1. Text Analysis Portal for Research (TAPoR): https://tapor.ca/home.
-1. OpenAIRE’s research information dataset: https://explore.openaire.eu/.
-1. DARIAH-EU’s catalogue of community-developed tools and services: https://www.dariah.eu/tools-services/tools-and-services/.
+2. Chiara Martignano. «DSETools (Catalogue of Software Tools for Digital Scholarly Editing)». Zenodo, 12 January 2026. https://doi.org/10.5281/zenodo.18211572.
+3. Text Analysis Portal for Research (TAPoR): https://tapor.ca/home.
+4. OpenAIRE’s research information dataset: https://explore.openaire.eu/.
+5. DARIAH-EU’s catalogue of community-developed tools and services: https://www.dariah.eu/tools-services/tools-and-services/.
 
 ## Exercise
 
