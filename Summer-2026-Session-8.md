@@ -20,7 +20,7 @@ In addition, I will present work in progress regarding the automated synset attr
 
 **Ethics and Efficacy: Teaching and Learning Ancient Greek and Latin in an AI World**
 
-This session introduces how artificial intelligence (AI) tools are implemented as part of Ancient Greek and Latin teaching and learning at the introductory level. We will discuss the importance and impact of introducing students to current AI ethical issues, including environmental impact, data corruption, worker exploitation, copyright infringement, and cultural misunderstanding. With this grounding, we will then present best practices for supporting Ancient Greek and Latin teaching and learning with AI tools, such as AI model personalization, using public domain datasets, and prompt engineering tips. Through this, we aim to support teachers and learners that approach AI tools and their outputs critically, ethically, and with an open mind.
+The second part of this session introduces how artificial intelligence (AI) tools are implemented as part of Ancient Greek and Latin teaching and learning at the introductory level. We will discuss the importance and impact of introducing students to current AI ethical issues, including environmental impact, data corruption, worker exploitation, copyright infringement, and cultural misunderstanding. With this grounding, we will then present best practices for supporting Ancient Greek and Latin teaching and learning with AI tools, such as AI model personalization, using public domain datasets, and prompt engineering tips. Through this, we aim to support teachers and learners that approach AI tools and their outputs critically, ethically, and with an open mind.
 
 ## Required readings
 
