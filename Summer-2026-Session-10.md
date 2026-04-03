@@ -13,8 +13,10 @@
 ## Outline
 
 This session presents two case studies drawn from the project MAPPOLA - Mapping Out the Poetic Landscape(s) of the Roman Empire (ERC Starting Grant 2019-2024)  and the ongoing project “SIGN-IT – Signacula in Roman and Post-Roman Italy: marking religious and cultural identity (2nd-11th c. CE)” (funded by the EU under the HORIZON.1.2 - Marie Skłodowska-Curie Actions). The former focuses on verse inscriptions, while the latter addresses the digital handling of data from signacula and “breadstamps” (matrices bearing text, graphic and/or iconographic motifs) used to stamp various materials during the Roman and Byzantine periods. 
+
 Digital editions of inscriptions present specific challenges when compared to other types of textual editions. Inscribed objects require an integrated approach that combines the transcription of the text with the physical description and its historical and archaeological context. In this sense, the materiality of the object is constitutive of the text itself and must be adequately represented within the digital model. 
 The session traces the full workflow from the formulation of research questions to the design of the publication platform, showing how scholarly objectives shaped technical decisions. 
+
 Structure and functionalities of the MAPPOLA database enable users to explore verse inscriptions through socio-historical perspectives, including geographical distribution, layout features, metrical typologies and prosopographical data. In this context, the use of Linked Open Data and controlled vocabularies (see EAGLE and FAIR Vocabularies) play a crucial role in ensuring interoperability and semantic consistency.   The SIGN-IT corpus has been developed based on the TEI-EpiDoc schema and the existing standards in metadata enrichment, in order to ensure interoperability with broader epigraphic and sphragistic corpora and to combine a digital edition with a database structure that facilitates queries and quantitative analysis.The overall aim of this session is to offer methodological reflections and concrete workflow examples for building a reusable digital infrastructure devoted to the study of inscribed objects.
 
 ## Required readings
@@ -67,4 +69,4 @@ Encode one verse inscription from the database [MAPPOLA](https://db.mappola.eu/)
 * layout features
 * in the text transcription, encode metrical features using the <lg> and <l> elements.
 * Add prosopographical markup for all people mentioned in the text
-1. For the visualisation, log in to [EdEp Editor](https://edep.adw.uni-heidelberg.de/index.html) using the demo account and upload your XML file.
+5. For the visualisation, log in to [EdEp Editor](https://edep.adw.uni-heidelberg.de/index.html) using the demo account and upload your XML file.
