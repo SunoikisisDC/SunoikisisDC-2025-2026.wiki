@@ -52,3 +52,5 @@ Internationalem Kolloquiums zur Lateinischen Linguistik, Innsbrucker Beiträge z
 2. Introductory Latin Personalized GenAI Tool Dataset. V3. June 6, 2025. Archived by figshare. https://doi.org/10.6084/m9.figshare.29261450.v3.
 
 ## Exercise
+
+TBA
