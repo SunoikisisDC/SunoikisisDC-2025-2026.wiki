@@ -6,7 +6,7 @@
 
 **Convenors**: Franz Fischer (Ca' Foscari University of Venice)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/n33G1mJWqXg?si=V_v3C0AiCCFrdwHM
 
 **Slides**: TBA (PDF)
 
