@@ -6,7 +6,7 @@
 
 **Convenors**: Hannah Busch (University of Cologne)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/MHMYAW-oZlc?si=WS9wYShUuogEPwmh
 
 **Slides**: TBA (PDF)
 
