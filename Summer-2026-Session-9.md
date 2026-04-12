@@ -6,7 +6,7 @@
 
 **Convenors**:   Elisabeth Günther (Heidelberg University), Sven Günther (Northeast Normal University, Changchun)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/o6wI0gOKn_4?si=mleUYBrtDBT6CHZY
 
 **Slides**: TBA (PDF)
 
