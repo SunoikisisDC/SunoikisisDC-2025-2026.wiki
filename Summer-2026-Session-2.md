@@ -6,7 +6,7 @@
 
 **Convenors**: Chiara Martignano (Ca' Foscari University of Venice), Roberto Rosselli Del Turco (University of Turin)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/ERvviqocloU?si=kANLMLGmHpWmScAL
 
 **Slides**: TBA (PDF)
 
