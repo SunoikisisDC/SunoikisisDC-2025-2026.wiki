@@ -6,7 +6,7 @@
 
 **Convenors**:    Chiara Cenati (University of Vienna), Lucia Maria Orlandi (École française de Rome)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/jSBK3VAVPUI?si=VjeXV6_an-au5SdT
 
 **Slides**: TBA (PDF)
 
