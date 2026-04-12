@@ -6,7 +6,7 @@
 
 **Convenors**: Valeria Boano (KU Leuven), Francesca Dell'Oro (University of Bologna), Francesco Mambrini (Università Cattolica del Sacro Cuore)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/8qRNQPzGRYQ?si=Itg4RBwV6e6dZaFL
 
 **Slides**: TBA (PDF)
 
