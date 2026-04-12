@@ -6,7 +6,7 @@
 
 **Convenors**: Monica Berti (Leipzig University), Camillo Pellizzari (Scuola Normale Superiore, Pisa)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/HuFZNZ7E9pw?si=-E285sB484SriKpA
 
 **Slides**: TBA (PDF)
 
