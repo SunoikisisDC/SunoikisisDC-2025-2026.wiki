@@ -6,7 +6,7 @@
 
 **Convenors**: Daniele Fusi (Ca' Foscari University of Venice), Paolo Monella (Kore University of Enna)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/_t0VarN-lG0?si=YdK3Jbv3MD-Huhay
 
 **Slides**: TBA (PDF)
 
