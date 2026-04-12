@@ -6,7 +6,7 @@
 
 **Convenors**:  Edward Ross (University of Reading), Chiara Zanchi (University of Pavia)
 
-**Youtube link**: TBA
+**Youtube link**: https://www.youtube.com/live/3wpP2iV1knI?si=JmMJkw_adqkNwSQ2
 
 **Slides**: TBA (PDF)
 
