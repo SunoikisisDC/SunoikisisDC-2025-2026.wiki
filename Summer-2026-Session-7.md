@@ -14,10 +14,13 @@
 
 The firt part of this session investigates the potential of semantic annotation and Wikidata linking for enabling broad-scale analysis of a Latin corpus. The focus will be on the annotation of persons in books 2-6 of the Naturalis Historia by Pliny the Elder. In the first part of the presentation, the methodologies used to annotate the text will be outlined, namely Named Entity Recognition and Linking and the subsequent extraction of relevant property values from Wikidata. In the second part, the extracted data regarding the geographical origin and languages spoken by the mentioned individuals will be used to explore a case study concerning Pliny’s attitude towards Roman and Greek persons. Scholarly interpretations of the matter are not univocal, particularly regarding the author’s relationship with the Greeks, with some pointing to a critical stance and others recognizing his great admiration. The exploration of the dataset will shed light on this problem within a distant reading approach.
 
+The second part of this session focuses on anthroponyms within linguistics and philology, based on the recent edition of the famous – and still somewhat mysterious – corpus of lead tablets from Styra (Euboea). Proper names have a linguistic history that runs parallel to that of the appellative lexicon, yet also diverges from it, revealing at various levels connections with the contingent history and culture of a given region. The lead tablets from Styra bear almost exclusively personal names and were used for voting, drawing lots and/or attesting a citizen’s presence. As such, they constitute one of our most important witnesses to democratic practices in Greece at the beginning of the 5th century BCE. It will be outlined how the edition of this peculiar corpus has required a double methodology: a more epigraphical approach for the extant – old and new – tablets, and a more philological one for the lost material. Besides the editorial aspects, the digital edition makes it possible to take into account linguistic aspects of the names, such as their microsyntax, derivational processes, and statistical distribution within Ancient Greek anthroponomastics, thereby shedding light on broader social and cultural dynamics. 
+
 ## Required readings
 
 * Fantoli, M., Boano, V., de Graaf, E., Pellizzari di San Girolamo, C.C. (2026). Wikidata as a Knowledge Base for People of the Greco-Roman World. Journal of Open Humanities Data, 12, Art.No. 21. doi: [10.5334/johd.457](https://doi.org/10.5334/johd.457)
 * Serbat, G. (1987). Il y’a Grecs et Grecs! Quel sens donner au prétendu antihéllénisme de Pline? Helmantica, 38, 272–282. url: https://summa.upsa.es/high.raw?id=0000003218&name=00000001.original.pdf.
+* [The Lexicon of Greek Personal Names](https://www.lgpn.ox.ac.uk/greek-names) (in particular: Naming practices, The formation of names, The ‘meanings’ of names)
 
 ## Further readings
 
@@ -27,11 +30,19 @@ The firt part of this session investigates the potential of semantic annotation 
 * Rydberg-Cox, J. (2021). Modeling the Sources and Topics of Pliny’s Natural History. Umanistica Digitale, (11), 217–229. https://doi.org/10.6092/issn.2532-8816/12521
 * Scharpf, P., Breitinger, C., Spitz, A., Meuschke, N., Greiner-Petter, A., Schubotz, M., & Gipp, B. (2026). Entity Linking with Wikidata: A Systematic Literature Review. ACM Comput. Surv., 58(9), 227:1-227:50. https://doi.org/10.1145/3795134
 * Wallace-Hadrill, A. (1990). Pliny the Elder and man’s unnatural history. Greece and Rome, 37(1), 80–96. https://doi.org/10.1017/S0017383500029582
+* Digital edition of the lead tablets from Styra (Euboea), forthcoming. 
+* Dell’Oro, F. 2026. Eretria XXVII – Les lamelles de Styra. Nouvelle édition avec étude paléographique, dialectologique et onomastique. Lausanne: ESAG/InFolio 
+* Dell’Oro, F. 2020. La question de l’authenticité du lot ‘Waddington’ dans le corpus des lamelles de Styra (IG XII 9, 56): l’apport de la linguistique. Historische Sprachforschung 133, 43–61. https://www.jstor.org/stable/27188455?seq=1
+* Masson, O. 1992. Les lamelles de plomb de Styra, IG XII 9,56: essai de bilan. Bulletin de Correspondance Hellénique 116, 61–72. https://www.persee.fr/doc/bch_0007-4217_1992_num_116_1_1695
 
 ## Resources
 
 * Fantoli, M., de Graaf, E., Boano, V. I., Pellizzari di San Girolamo, C. C., & Verreth, H. (2025). Replication Data for: Wikidata as a Knowledge Base for People of the Graeco-Roman World (Version V2) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/42QMWG
+* LGPN: https://www.lgpn.ox.ac.uk
+* LGPN-Ling: https://lgpn-ling.huma-num.fr/about.html
 
 ## Exercise
 
-The exercise consists of a Jupyter Notebook that will guide students through the Python code necessary to process the textual dataset and perform a statistical analysis of the individuals mentioned in the corpus. Students will be provided with a subset of the original corpus, and will be able to reproduce the analysis.
+Part 1) The exercise consists of a Jupyter Notebook that will guide students through the Python code necessary to process the textual dataset and perform a statistical analysis of the individuals mentioned in the corpus. Students will be provided with a subset of the original corpus, and will be able to reproduce the analysis.
+
+Part 2) Two exercises will be proposed: the first will consist of editing one of the tablets, and the second of providing a linguistic analysis of a proper name. In both cases, the information will be encoded using or slightly adapting the TEI language and schemas.
