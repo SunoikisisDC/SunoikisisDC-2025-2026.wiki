@@ -66,4 +66,4 @@ This seminar will introduce participants to the principles, practices and future
 * integration of external data and resources
 * usability, menu, navigation and alternative access to texts and other contents
 * intended audience, users, readers (scholars, disciplines, public, communities)
-1) If you have even more time, you can provide a general assessment of the edition: What are strengths & weaknesses, highlights & shortcomings? How does the edition compare to other digital or print editions in the field?
+4) If you have even more time, you can provide a general assessment of the edition: What are strengths & weaknesses, highlights & shortcomings? How does the edition compare to other digital or print editions in the field?
