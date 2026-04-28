@@ -4,7 +4,7 @@
 
 **Date**: Tuesday April 28, 2026 - 16:30–18:00 BST = 17:30–19:00 CEST
 
-**Convenors**: Chiara Martignano (Ca' Foscari University of Venice), Roberto Rosselli Del Turco (University of Turin)
+**Convenors**: Chiara Martignano (University of Padua), Roberto Rosselli Del Turco (University of Turin)
 
 **Youtube link**: https://www.youtube.com/live/ERvviqocloU?si=kANLMLGmHpWmScAL
 
