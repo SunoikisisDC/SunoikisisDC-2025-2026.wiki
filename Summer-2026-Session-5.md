@@ -16,7 +16,7 @@ The goal of this session is to introduce the [Wikidata](https://www.wikidata.org
 
 - Introduction to [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) and the [Wikidata Query Service](https://query.wikidata.org);
 - Query examples for Wikidata items of the [Paulys Realencyclopädie der classischen Altertumswissenschaft (Pauly-Wissowa)](https://de.wikisource.org/wiki/Paulys_Realencyclopädie_der_classischen_Altertumswissenschaft);
-- Query examples and visualization of Wikidata statements in the Catalog of the [Linked Ancient Greek and Latin project](https://catalog.lagl.org).
+- Query examples and visualization of Wikidata statements in the [Catalog](https://catalog.lagl.org) of the [Linked Ancient Greek and Latin (LAGL)] (https://www.lagl.org) project.
 
 ## Required readings
 
