@@ -14,7 +14,7 @@
 
 The goal of this session is to introduce the [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) knowledge base and its use for the study of the Graeco-Roman World. After an introduction, the session will focus on examples to extract information from Wikidata and structure Wikidata items about Ancient Greek and Latin entities. The session will be structured in this way: 
 
-- Introduction to [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) and the [Wikidata Query Service](https://query.wikidata.org) Wikidata Query Service;
+- Introduction to [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) and the [Wikidata Query Service](https://query.wikidata.org);
 - Query examples from Wikidata items of the [Paulys Realencyclopädie der classischen Altertumswissenschaft (Pauly-Wissowa)](https://de.wikisource.org/wiki/Paulys_Realencyclopädie_der_classischen_Altertumswissenschaft);
 - Query examples and visualization of Wikidata statements in the Catalog of the [Linked Ancient Greek and Latin project](https://catalog.lagl.org).
 
