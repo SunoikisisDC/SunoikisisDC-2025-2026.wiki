@@ -31,17 +31,17 @@ The goal of this session is to introduce the [Wikidata](https://www.wikidata.org
 
 ## Resources
 
-About Wikidata:
+### About Wikidata:
 - General introduction to Wikidata: slides at https://commons.wikimedia.org/wiki/File:An_introduction_to_Wikidata_and_its_use_for_librarians_and_researchers.pdf and video at https://www.youtube.com/watch?v=4iiL9WFx2JY
 - General introduction to editing Wikidata: slides at https://commons.wikimedia.org/wiki/File:Editing_Wikidata_(Art%2BFeminism_2026).pdf and video at https://www.youtube.com/watch?v=6vRrasGCifE&t=2750s
 
-About Pauly-Wissowa:
+### About Pauly-Wissowa:
 - Project page on German Wikisource: https://de.wikisource.org/wiki/Paulys_Realencyclop%C3%A4die_der_classischen_Altertumswissenschaft
 - Project page on Wikidata: https://www.wikidata.org/wiki/Wikidata:WikiProject_Antiquity/Pauly-Wissowa
 - Presentation _Paulys Realencyclopädie. Paulys RE (1893-1980) on Wikisource.de_: slides at https://commons.wikimedia.org/wiki/File:Paulys_Realencyclop%C3%A4die_der_classischen_Altertumswissenschaft_(RE)_1893-1980_on_Wikisource.de_(Wikicite_2025).pdf
 - Presentation _Interlinking of the Wikisource version of the Paulys Realencyclopädie der classischen Altertumswissenschaft (RE)_: slides at https://commons.wikimedia.org/wiki/File:Interlinking_of_the_Wikisource_version_of_the_Paulys_Realencyclop%C3%A4die_der_classischen_Altertumswissenschaft_(RE)_(WikiCite_2025).pdf
 
-About LAGL:
+### About LAGL:
 - LAGL (Linked Ancient Greek and Latin): https://www.lagl.org/
 - WikiProject LAGL in Wikidata: https://www.wikidata.org/wiki/Wikidata:WikiProject_LAGL
 
