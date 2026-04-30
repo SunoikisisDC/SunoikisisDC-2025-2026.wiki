@@ -46,3 +46,4 @@ The goal of this session is to introduce the [Wikidata](https://www.wikidata.org
 - WikiProject LAGL in Wikidata: https://www.wikidata.org/wiki/Wikidata:WikiProject_LAGL
 
 ## Exercise
+TBA
