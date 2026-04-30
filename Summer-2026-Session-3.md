@@ -33,8 +33,21 @@ During the second part of the session, we will explore some new research opportu
 * The Archimedes Palimpsest Project: https://www.archimedespalimpsest.org/
 * Welscher Gast Digital, UB Heidelberg: https://digi.ub.uni-heidelberg.de/wgd/
 * [Sinai Manuscripts Digital Library A publication of St. Catherine's Monastery of the Sinai, Egypt](https://sinaimanuscripts.library.ucla.edu/)
+* [Codices Palatini graeci](https://digi.ub.uni-heidelberg.de/de/bpd/virtuelle_bibliothek/codpalgraec/signatur/1-99.html)
+* [Cologne Papyrus Collection](https://papyri.uni-koeln.de/) ([Translation](https://papyri-uni--koeln-de.translate.goog/?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp))
+* [Marginal Scholarship](https://database.marginalscholarship.nl/): The Practice of Learning in the Early Middle Ages
+* [The prayer book of Mary of Guelders](https://bijzonderecollecties.ubn.ru.nl/digital/collection/p21010coll3)
+* [The Digital Vercelli Book](http://vbd.humnet.unipi.it/beta/#135v)
+* [Virtual Mappa. Digital Editions of Medieval Maps of the World](https://sims2.digitalmappa.org/36)
 * Lazarus Project (MSI): https://lazarusprojectimaging.com/
 
 ## Exercise
 
-TBA
+1. Pick one of the projects listed above in the section „Resources“, or any other virtual manuscript library or digital edition that includes digital facsimiles of handwritten objects. 
+1. Answer the following questions:
+* Which field of study is the project from?
+* What types of “objects” does it deal with?
+* What is the target audience?
+* What kinds of data does it provide?
+* Which features does the user interface have?
+3. What would you like to see that is missing?
