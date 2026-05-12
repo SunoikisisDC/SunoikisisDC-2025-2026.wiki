@@ -121,12 +121,12 @@ So, in the next steps, you can replace the "§" placeholders with the relevant U
 
 #### How to do it (3 approaches)
  
-#### 1. Manually, with 'DBPedia lookup' (recommended for this exercise)
+##### 1. DBPedia lookup (recommended for this exercise)
 
 1. Use the search function in <https://lookup.dbpedia.org/>
     - You will see that DBPedia URIs look like `http://dbpedia.org/resource/Troy`
 
-##### 2. Geek approach (SPARQL)
+##### 2. DBPedia geek approach (SPARQL query)
 
 1. Go to <https://dbpedia.org/sparql>
 2. Paste a SPARQL query like this, after replacing `Troy` with the 'label' you are searching, and hit 'Execute Query':
