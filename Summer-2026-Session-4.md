@@ -309,8 +309,8 @@ So you can see the power of LOD in action!
 
 1. Click on the *Parse XML entities* button ![parse XML entities](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-parse.jpg)
 2. Check the entities list in the new window that has appeared just above the map
-3. Click on the *Fly to this location* button ![fly to this location](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-fly.jpg) in the Lavinium row (or in any other row of a place) and check the map. Where does the geographical information (latitude, longitude) come from? Is it encoded in the TEI XML file?
-4. Click on the *View details* button ![view details](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-info.jpg) for each entity and check the *Details* window that appears. Where does this information come from? Is it encoded in the TEI XML file?
+3. Click on the *View details* button ![view details](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-info.jpg) for each entity and check the *Details* window that appears. Where does this information come from? Is it encoded in the TEI XML file?
+4. Click on the *Fly to this location* button ![fly to this location](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/button-fly.jpg) in the Lavinium row (or in any other row of a place) and check the map. Where does the geographical information (latitude, longitude) come from? Is it encoded in the TEI XML file?
 5. Switch the language of the abstract in the dropdown menu
 6. Does the system show any geographical information for people (Juno)? Why?
 
