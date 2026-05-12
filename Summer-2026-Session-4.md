@@ -126,7 +126,7 @@ So, in the next steps, you can replace the "§" placeholders with the relevant U
 1. Use the search function in <https://lookup.dbpedia.org/>
     - You will see that DBPedia URIs look like `http://dbpedia.org/resource/Troy`
 
-##### 2. DBPedia geek approach (SPARQL query)
+##### 2. DBPedia 'geek' approach (SPARQL query)
 
 1. Go to <https://dbpedia.org/sparql>
 2. Paste a SPARQL query like this, after replacing `Troy` with the 'label' you are searching, and hit 'Execute Query':
@@ -181,7 +181,7 @@ So the semantic markup of your TEI XML file is actually linked to the Semantic W
 #### How to do it
 
 1. Find the `§020 Insert persons` and the `§030 Insert places` bookmarks in the 'incomplete' TEI XML file (`aen_incomplete.xml`)
-2. Replace the "§" placeholders (e. g the "§" in `<idno type="dbpedia">§</idno>`) the relevant LOD URIs, i.e.:
+2. Replace the "§" placeholders (e. g the "§" in `<idno type="dbpedia">§</idno>`) with the relevant LOD URIs, i.e.:
 
 Entity   | URI      | URI
 ---      | ---      | ---
@@ -210,13 +210,40 @@ Italia   | VIAF     | <http://viaf.org/viaf/152361066>
 
 
 
-
-
-
-
-
-
 ### Step 4
+
+#### What you are doing
+
+Connect the `<personName>` and the `<placeName>` elements in the TEI `<text>` to the `<place>` and `<person>` elements in the TEI `<teiHeader>`.
+
+
+#### Why you are doing it
+
+Because this is the TEI Guidelines strategy: the `<text>` points to the to `<teiHeader>`, and the latter inlcudes the LOD URIs.
+
+#### How to do it
+
+1. Find the `§040` bookmark in the 'incomplete' TEI XML file (`aen_incomplete.xml`)
+2. Replace the "§" placeholders (e. g the "§" in `<placeName ref="§">Troiae</placeName`) with pointers to the `xml:id` of the relevant `<person>` or `<place>` in the `<teiHeader>` (e.g. `pl_troia` for Troy). Remember that in XML pointers start with `#`, so the result for Troy should be `placeName ref="#pl_troia">Troiae</placeName>`.
+
+
+
+#### What to do if anything goes wrong
+
+- Download the ['complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml) of the TEI XML file, in which all TEI markup has been completed, so you are ready for the next steps
+    - Use the top-right 'download raw file' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
+    - Please note in which folder you are downloading this file. You can replace the previous version and resume work from the 'complete' file for the next steps
+
+
+
+
+
+
+
+
+
+
+### Step 5
 
 #### What you are doing
 
@@ -244,7 +271,7 @@ Call on us.
 
 
 
-### Step 5
+### Step 6
 
 #### What you are doing
 
@@ -268,7 +295,7 @@ This step is not directly relevant to LOD: if things don't go your way, just ski
 
 
 
-### Step 6
+### Step 7
 
 #### What you are doing
 
