@@ -224,7 +224,7 @@ Because this is the TEI Guidelines strategy: the `<text>` points to the to `<tei
 #### How to do it
 
 1. Find the `§040` bookmark in the 'incomplete' TEI XML file (`aen_incomplete.xml`)
-2. Replace the "§" placeholders (e. g the "§" in `<placeName ref="§">Troiae</placeName`) with pointers to the `xml:id` of the relevant `<person>` or `<place>` in the `<teiHeader>` (e.g. `pl_troia` for Troy). Remember that in XML pointers start with `#`, so the result for Troy should be `placeName ref="#pl_troia">Troiae</placeName>`.
+2. Replace the "§" placeholders (e. g the "§" in `<placeName ref="§">Troiae</placeName`) with pointers to the `xml:id` of the relevant `<person>` or `<place>` in the `<teiHeader>` (e.g. `pl_troia` for Troy). Remember that in XML pointers start with `#`, so the result for Troy should look like `<placeName ref="#pl_troia">Troiae</placeName>`.
 
 
 
