@@ -87,7 +87,7 @@ This is the base file that you will connect with LOD entities in the next steps.
 
 ### What to do if anything goes wrong
 
-You need this starting file for the next steps. So call on us instructors, and we'll help you to download it.
+No problem: the website already has a working TEI XML file, so you don't really have to upload your one.
 
 
 
@@ -265,7 +265,7 @@ The [website](https://summer-lod.fusi-soft.com/) already includes a default vers
 
 #### What to do if anything goes wrong
 
-Call on us.
+Not much: you need this starting file for the next steps.
 
 
 
@@ -316,4 +316,4 @@ So you can see the power of LOD in action!
 
 #### What to do if anything goes wrong
 
-Call on us.
+Not much, but please drop us a line to let us know that the LOD parsing didn't work for you.
