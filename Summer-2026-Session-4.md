@@ -66,6 +66,12 @@ The lesson includes two parts: (1) a theoretical introduction to LOD and (2) a h
 
 ## Exercise
 
+### Files to download
+
+1. ['Incomplete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_incomplete.xml) of the TEI XML file
+2. ['Complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml)
+
+
 ### Step 1
 
 #### What you are doing
@@ -79,7 +85,7 @@ This is the base file that you will connect with LOD entities in the next steps.
 
 #### How to do it
 
-1. Download the ['incomplete' file](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_incomplete.xml) of the TEI XML file
+1. Download the ['incomplete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_incomplete.xml) of the TEI XML file
     - Use the top-right 'download raw file' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
 2. Save the file in a folder of your computer where you will be able to find it later
 3. Open it with your XML editor to check if the download worked
