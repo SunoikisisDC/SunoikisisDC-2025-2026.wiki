@@ -80,7 +80,7 @@ This is the base file that you will connect with LOD entities in the next steps.
 #### How to do it
 
 1. Download the ['incomplete' file](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_incomplete.xml) of the TEI XML file
-    - Use the top-right 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
+    - Use the top-right 'download raw file' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
 2. Save the file in a folder of your computer where you will be able to find it later
 3. Open it with your XML editor to check if the download worked
 4. Keep it open in your XML editor, for the next step
@@ -203,7 +203,7 @@ Italia   | VIAF     | <http://viaf.org/viaf/152361066>
 #### What to do if anything goes wrong
 
 - Download the ['complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml) of the TEI XML file, in which all URIs have been included, so you are ready for the next steps
-    - Use the top-right 'download raw data' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
+    - Use the top-right 'download raw file' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png)
     - Please note in which folder you are downloading this file. You can replace the previous version and resume work from the 'complete' file for the next steps
 
 
