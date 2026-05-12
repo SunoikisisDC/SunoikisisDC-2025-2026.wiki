@@ -69,7 +69,10 @@ The lesson includes two parts: (1) a theoretical introduction to LOD and (2) a h
 ### Files to download
 
 1. ['Incomplete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_incomplete.xml) of the TEI XML file
+    - Use the top-right 'download raw file' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png) to download it
 2. ['Complete' version](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/data/Summer-2026-Session-4/XML/aen_complete.xml)
+    - Use the top-right 'download raw file' button ![download button](https://raw.githubusercontent.com/SunoikisisDC/SunoikisisDC-2025-2026/main/data/Summer-2026-Session-4/button_images/gitbhub-download-detail.png) to download it
+
 
 
 ### Step 1
