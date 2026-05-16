@@ -25,10 +25,12 @@ The goal of this session is to introduce the [Wikidata](https://www.wikidata.org
 
 ## Further readings
 
+- Zhao, F. (2022) ‘A Systematic Review of Wikidata in Digital Humanities Projects’, Digital Scholarship in the Humanities, 38(2), pp. 852-874. Available at: https://doi.org/10.1093/llc/fqac083.
 - Vrandečić, D., Pintscher, L. and Krötzsch, M. (2023) ‘Wikidata: The Making Of’. Companion Proceedings of the ACM Web Conference 2023, pp. 615-624. Available at: https://doi.org/10.1145/3543873.3585579.
-- Zhao, F. ‘A Systematic Review of Wikidata in Digital Humanities Projects’, Digital Scholarship in the Humanities, 38(2), pp. 852-874. Available at: https://doi.org/10.1093/llc/fqac083.
 - Berti, M. (ed.) _Nomina Omina: Ancient Greek and Latin Proper Names in the Age of Artificial Intelligence_. Digital Classics Online. Themenheft 12,2. Heidelberg: Propylaeum 2026. Available at https://doi.org/10.11588/dco.2026.12.2.
 - Pellizzari di San Girolamo, C. C. (2026) ‘Hypotheseis, a Database of Named Entities Surrounding Greek Rhetorical Exercises’, Digital Classics Online, 12(2), pp. 82-100. Available at: https://doi.org/10.11588/dco.2026.12.112296.
+- Pellizzari di San Girolamo, C. C. (2026). ‘Wikidata and Authority Files: Reconciliation and Cooperation Procedures‘. JLIS.It, 17(2), pp. 33-50. Available at https://doi.org/10.36253/jlis.it-698.
+
 
 ## Resources
 
