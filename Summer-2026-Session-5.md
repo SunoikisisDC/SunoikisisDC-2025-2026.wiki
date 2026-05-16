@@ -8,7 +8,7 @@
 
 **Youtube link**: https://www.youtube.com/live/HuFZNZ7E9pw?si=-E285sB484SriKpA
 
-**Slides**: TBA (PDF)
+**Slides**: [Google Slides](https://docs.google.com/presentation/d/1Gr37btGrKtsI-duRsrAweAg1vPTHSkiP4d39bcgtp6c/edit?slide=id.p#slide=id.p)
 
 ## Outline
 
