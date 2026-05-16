@@ -44,6 +44,7 @@ The goal of this session is to introduce the [Wikidata](https://www.wikidata.org
 
 ### About LAGL:
 - LAGL (Linked Ancient Greek and Latin): https://www.lagl.org/
+- LAGL Catalog: https://catalog.lagl.org
 - WikiProject LAGL in Wikidata: https://www.wikidata.org/wiki/Wikidata:WikiProject_LAGL
 
 ## Exercise
