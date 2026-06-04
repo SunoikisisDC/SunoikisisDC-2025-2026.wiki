@@ -19,6 +19,7 @@ The second part of this session focuses on anthroponyms within linguistics and p
 ## Required readings
 
 * Fantoli, M., Boano, V., de Graaf, E., Pellizzari di San Girolamo, C.C. (2026). Wikidata as a Knowledge Base for People of the Greco-Roman World. Journal of Open Humanities Data, 12, Art.No. 21. doi: [10.5334/johd.457](https://doi.org/10.5334/johd.457)
+* Matilde Garré. LGPN-Ling for the Preservation of Greek Personal Names in a Digital Environment. Digital Classics Online, 2026, 12 (2), pp.124-139. [10.11588/dco.2026.12.112291](https://dx.doi.org/10.11588/dco.2026.12.112291).
 * Serbat, G. (1987). Il y’a Grecs et Grecs! Quel sens donner au prétendu antihéllénisme de Pline? Helmantica, 38, 272–282. url: https://summa.upsa.es/high.raw?id=0000003218&name=00000001.original.pdf.
 * [The Lexicon of Greek Personal Names](https://www.lgpn.ox.ac.uk/greek-names) (in particular: Naming practices, The formation of names, The ‘meanings’ of names)
 
