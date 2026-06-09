@@ -48,7 +48,8 @@ The third part focuses on morphosyntactic annotation, introducing treebanks and 
 * LGPN-Ling: https://lgpn-ling.huma-num.fr/about.html
 * Universal Dependencies: https://universaldependencies.org
 * UDPipe: https://lindat.mff.cuni.cz/services/udpipe
-* Conllueditor: https://github.com/Orange-OpenSource/conllueditor 
+* Conllueditor: https://github.com/Orange-OpenSource/conllueditor (older version: [2.32.2](https://github.com/Orange-OpenSource/conllueditor/releases/tag/V2.32.2)) 
+* UD Validation tool: https://github.com/universaldependencies/tools
 
 
 ## Exercise
