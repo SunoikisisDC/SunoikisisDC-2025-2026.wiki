@@ -46,8 +46,8 @@ The third part focuses on morphosyntactic annotation, introducing treebanks and 
 * Fantoli, M., de Graaf, E., Boano, V. I., Pellizzari di San Girolamo, C. C., & Verreth, H. (2025). Replication Data for: Wikidata as a Knowledge Base for People of the Graeco-Roman World (Version V2) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/42QMWG
 * LGPN: https://www.lgpn.ox.ac.uk
 * LGPN-Ling: https://lgpn-ling.huma-num.fr/about.html
-* Universal Dependencies: https://universaldependencies.org/
-* UDPipe: https://lindat.mff.cuni.cz/services/udpipe/
+* Universal Dependencies: https://universaldependencies.org
+* UDPipe: https://lindat.mff.cuni.cz/services/udpipe
 * Conllueditor: https://github.com/Orange-OpenSource/conllueditor 
 
 
