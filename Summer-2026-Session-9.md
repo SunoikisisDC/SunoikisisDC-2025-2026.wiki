@@ -23,8 +23,8 @@ We will show all experiments on our own computer and share the screen. Besides t
 ## Required readings
 
 * Personification in Brill's New Pauly Online: https://referenceworks.brill.com/display/entries/NPOE/e915780.xml
-* E. Günther, Teaching AI in Archaeology: Practising Pattern Recognition with Orange Data Mining, Journal of Ancient Civilizations 40/2 (2025), pp. 229–246. DOI: 10.16758/j.cnki.1004-9371.2025.04.022.
-* Personification in ancient rhetorical discourse.
+* E. Günther, [Teaching AI in Archaeology: Practising Pattern Recognition with Orange Data Mining](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/fb3ec802417f5a1d11841418f5d04d8d04ee2087/data/Summer-2026-Session-9/JAC%2040_2(2025)-EGuenther.pdf), Journal of Ancient Civilizations 40/2 (2025), pp. 229–246. DOI: 10.16758/j.cnki.1004-9371.2025.04.022.
+* [Personification in ancient rhetorical discourse](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/fb3ec802417f5a1d11841418f5d04d8d04ee2087/data/Summer-2026-Session-9/Personification%20in%20ancient%20rhetorical%20discourse.pdf).
 
 ## Resources
 
