@@ -64,9 +64,9 @@ Encode one verse inscription from the database [MAPPOLA](https://db.mappola.eu/)
 1. Download and use the [EpiDoc template](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml). 
 1. Refer to the [Text Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/cheatsheet.pdf) sheet for text transcription elements, and the [Structured Data Quick Reference](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/msword/structure-cheatsheet.pdf) for descriptive and historical features.
 1. Make sure to encode the following features, using controlled vocabularies and geographical gazetteers when appropriate: 
-* provenance
-* object type, material, and typology
-* layout features
-* in the text transcription, encode metrical features using the <lg> and <l> elements.
-* Add prosopographical markup for all people mentioned in the text
+> * provenance
+> * object type, material, and typology
+> * layout features
+> * in the text transcription, encode metrical features using the <lg> and <l> elements.
+> * Add prosopographical markup for all people mentioned in the text
 5. For the visualisation, log in to [EdEp Editor](https://edep.adw.uni-heidelberg.de/index.html) using the demo account and upload your XML file.
