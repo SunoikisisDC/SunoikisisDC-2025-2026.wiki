@@ -53,4 +53,22 @@ Internationalem Kolloquiums zur Lateinischen Linguistik, Innsbrucker Beiträge z
 
 ## Exercise
 
-TBA
+1. Select 8 groups of synonymous words from the GitHub repository at the following link: https://github.com/unipv-larl/llms-ag/blob/main/Data%20for%20fine%20tuning/train.jsonl.
+
+### Tips
+
+> * In the file, one Ancient Greek word is marked as "input" and the others as "synonyms." You can ignore this distinction and simply consider all the words listed on a single line as synonyms.
+> * Please note that these groups were compiled by conflating two back-translation dictionaries (refer to the slides).
+> * Avoid selecting groups that are too large.
+> * Try to balance your sample by Part of Speech (POS): select 2 noun groups, 2 verb groups, 2 adjective groups, and 2 adverb groups.
+> * If you encounter any difficulties while annoating, feel free to adjust your sample and focus exclusively on nouns and adjectives.
+
+2. For each of these groups, choose the synset that you find most appropriate to describe the sense in which these words can be considered synonymous.
+
+### Tips
+
+> * Remember that WordNet uses a broad definition of synonymy. The words do not need to be synonymous in every possible context; rather, they should be interchangeable in at least some contexts.
+> * To find the synset, start with the Open English WordNet repository: [https://en-word.net/lemma/free](https://www.google.com/search?q=https%3A%2F%2Fen-word.net%2Flemma%2Ffree)
+> * You can look them up by searching for the corresponding English lemma and then checking the synset's gloss (definition).
+
+If you wish, it would be highly appreciated if you shared your completed annotations with Chiara Zanchi by sending your file to [chiara.zanchi@unipv.it](mailto:chiara.zanchi@unipv.it).
