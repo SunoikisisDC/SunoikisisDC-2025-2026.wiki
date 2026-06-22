@@ -8,7 +8,7 @@
 
 **Youtube link**: https://www.youtube.com/live/o6wI0gOKn_4?si=mleUYBrtDBT6CHZY
 
-**Slides**: [Slides session 9] (https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/1eed77c3d740bafa0c4519d00f9f9426f597ccb1/slides/SunoikisisDC-Summer-Session-09.pdf)
+**Slides**: [Slides session 9](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/1eed77c3d740bafa0c4519d00f9f9426f597ccb1/slides/SunoikisisDC-Summer-Session-09.pdf)
 
 ## Outline
 
