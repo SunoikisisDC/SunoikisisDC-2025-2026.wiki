@@ -6,7 +6,7 @@
 
 **Convenors**: Monica Berti (Leipzig University), Camillo Pellizzari (Scuola Normale Superiore, Pisa)
 
-**Youtube link**: https://www.youtube.com/live/HuFZNZ7E9pw?si=-E285sB484SriKpA
+**Youtube link**: https://www.youtube.com/live/HuFZNZ7E9pw
 
 **Slides**: [Slides Session 5](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/slides/SunoikisisDC-Summer-Session-05.pdf)
 
