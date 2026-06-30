@@ -67,6 +67,6 @@ Encode one verse inscription from the database [MAPPOLA](https://db.mappola.eu/)
 > * provenance
 > * object type, material, and typology
 > * layout features
-> * in the text transcription, encode metrical features using the <lg> and <l> elements.
+> * in the text transcription, encode metrical features using the `<lg>` and `<l>` elements.
 > * Add prosopographical markup for all people mentioned in the text
 5. For the visualisation, log in to [EdEp Editor](https://edep.adw.uni-heidelberg.de/index.html) using the demo account and upload your XML file.
