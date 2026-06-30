@@ -8,7 +8,7 @@
 
 **Youtube link**: https://www.youtube.com/live/jSBK3VAVPUI?si=VjeXV6_an-au5SdT
 
-**Slides**: TBA (PDF)
+**Slides**: [Slides Session 10](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/blob/main/slides/SunoikisisDC-Summer-Session-10.pdf)
 
 ## Outline
 
